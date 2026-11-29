@@ -14765,6 +14765,8 @@ effortless spontaneity
 * Danto, Arthur C. "Basic Actions." American Philosophical Quarterly, vol. 2, no. 2, 1965, pp. 141–48.
 * Mele, Alfred R. Springs of Action: Understanding Intentional Behavior. Oxford UP, 1992.
 
+<!-- -->
+
 * Maine de Biran. Essai sur les fondements de la psychologie. Edited by F. C. T. Moore, Vrin, 2001.
 * James, William. The Principles of Psychology. Henry Holt, 1890. 2 vols.
 * Ricoeur, Paul. Freedom and Nature: The Voluntary and the Involuntary. Translated by Erazim V. Kohák, Northwestern UP, 1966.
@@ -14772,6 +14774,8 @@ effortless spontaneity
 * Pacherie, Elisabeth. "The Phenomenology of Action: A Conceptual Framework." Cognition, vol. 107, no. 1, 2008, pp. 179–217.
 * Bayne, Tim. "The Phenomenology of Agency." Philosophy Compass, vol. 3, no. 1, 2008, pp. 182–202.
 * Shepherd, Joshua. The Shape of Agency: Control, Action, Skill, Knowledge. Oxford UP, 2021.
+
+<!-- -->
 
 * Hilgard, Ernest R. "The Trilogy of Mind: Cognition, Affection, and Conation." Journal of the History of the Behavioral Sciences, vol. 16, no. 2, 1980, pp. 107–17.
 * Ach, Narziss. Über die Willenstätigkeit und das Denken: Eine experimentelle Untersuchung mit einem Anhange: Über das Hippsche Chronoskop. Vandenhoeck und Ruprecht, 1905.

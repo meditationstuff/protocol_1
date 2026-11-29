@@ -2458,8 +2458,12 @@ Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators in the Langua
 * Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators: Typology and Historical Development." 8th Conference of the Association for Linguistic Typology (ALT8), 25 July 2009, University of California, Berkeley. Presentation.
 * Persohn, Bastian. The Polyfunctionality of 'Still' Expressions: A Cross-Linguistic Exploration. Language Science Press, 2024. Research on Comparative Grammar 4.
 
+<!-- -->
+
 * Hursthouse, Rosalind. "Arational actions." The Journal of Philosophy 88.2 (1991): 57-68.
 * Davidson, Donald. "Actions, reasons, and causes." The journal of philosophy 60.23 (1963): 685-700.
+
+<!-- -->
 
 * O'Shaughnessy, Brian. The Will: A Dual Aspect Theory. Cambridge UP, 1980. 2 vols.
 * Hornsby, Jennifer. Actions. Routledge and Kegan Paul, 1980.
@@ -2470,6 +2474,8 @@ Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators in the Langua
 * Danto, Arthur C. "Basic Actions." American Philosophical Quarterly, vol. 2, no. 2, 1965, pp. 141–48.
 * Mele, Alfred R. Springs of Action: Understanding Intentional Behavior. Oxford UP, 1992.
 
+<!-- -->
+
 * Maine de Biran. Essai sur les fondements de la psychologie. Edited by F. C. T. Moore, Vrin, 2001.
 * James, William. The Principles of Psychology. Henry Holt, 1890. 2 vols.
 * Ricoeur, Paul. Freedom and Nature: The Voluntary and the Involuntary. Translated by Erazim V. Kohák, Northwestern UP, 1966.
@@ -2477,6 +2483,8 @@ Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators in the Langua
 * Pacherie, Elisabeth. "The Phenomenology of Action: A Conceptual Framework." Cognition, vol. 107, no. 1, 2008, pp. 179–217.
 * Bayne, Tim. "The Phenomenology of Agency." Philosophy Compass, vol. 3, no. 1, 2008, pp. 182–202.
 * Shepherd, Joshua. The Shape of Agency: Control, Action, Skill, Knowledge. Oxford UP, 2021.
+
+<!-- -->
 
 * Hilgard, Ernest R. "The Trilogy of Mind: Cognition, Affection, and Conation." Journal of the History of the Behavioral Sciences, vol. 16, no. 2, 1980, pp. 107–17.
 * Ach, Narziss. Über die Willenstätigkeit und das Denken: Eine experimentelle Untersuchung mit einem Anhange: Über das Hippsche Chronoskop. Vandenhoeck und Ruprecht, 1905.
