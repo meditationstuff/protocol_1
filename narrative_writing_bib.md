@@ -2190,8 +2190,298 @@ New York: Regan Books. 1997.
 * -
 	* Barwise, Jon. “Scenes and Other Situations.” Journal of Philosophy 78(7) (1981): 369–397.
 	* Higginbotham, James. “The Logic of Perceptual Reports: An Extensional Alternative to Situation Semantics.” Journal of Philosophy 80(2) (1983): 100–127.
+* Maienborn, Claudia. 2007. “On Davidsonian and Kimian states.” In Ileana Comorovski and Klaus von Heusinger (eds.), Existence: Semantics and Syntax (Studies in Linguistics and Philosophy 84), 107–130. Dordrecht: Springer.
+	* Maienborn, Claudia. 2011. “Event semantics.” In Claudia Maienborn, Klaus von Heusinger, and Paul Portner (eds.), Semantics: An International Handbook of Natural Language Meaning, vol. 1 (HSK 33.1), 802–829. Berlin: De Gruyter Mouton.
+	* Moltmann, Friederike. 2013. On the distinction between abstract states, concrete states, and tropes. In Alda Mari, Claire Beyssade & Fabio Del Prete (eds.), Genericity, 292–311. Oxford: Oxford University Press.
+	* -
+		* Engelberg, Stefan. 2005. Kimian states and the grammar of predicative adjectives. Theoretical Linguistics 31(3): 331–347.
+		* Fábregas, Antonio & Rafael Marín. 2017. On non-dynamic eventive verbs in Spanish. Linguistics 55(3): 451–488.
+		* Maienborn, Claudia. 2001. On the position and interpretation of locative modifiers. Natural Language Semantics 9: 191–240.
+		* Maienborn, Claudia. 2005. On the limits of the Davidsonian approach: The case of copula sentences. Theoretical Linguistics 31(3): 275–316.
+		* Maienborn, Claudia. 2005. Eventualities and different things: A reply. Theoretical Linguistics 31(3): 383–.
+		* Rothstein, Susan. 2005. States and modification: A reply to Maienborn. Theoretical Linguistics 31(3): 375–.
+
+* Büring, Daniel. "On D-trees, beans, and B-accents." Linguistics and philosophy 26.5 (2003): 511-545.
+* Constant, Noah. 2014. Contrastive Topic: Meanings and Realizations. PhD dissertation, University of
+Massachusetts Amherst.
+* Onea, Edgar. 2016. Potential Questions at the Semantics–Pragmatics Interface. Current Research in the Semantics/Pragmatics Interface 33. Leiden: Brill.
+* Riester, Arndt. 2019. “Constructing QUD trees.” In Malte Zimmermann, Klaus von Heusinger & Edgar
+Onea (eds.), Questions in Discourse, Vol. 2: Pragmatics, 163–192. Current Research in the
+Semantics/Pragmatics Interface 36. Leiden: Brill.
+Riester, Arndt, Lisa Brunetti & Kordula De Kuthy. 2018. “Annotation guidelines for Questions under
+Discussion and information structure.” In Evangelia Adamou, Katharina Haude & Martine Vanhove
+(eds.), Information Structure in Lesser-Described Languages: Studies in Prosody and Syntax,
+403–443. Amsterdam: John Benjamins.
+
+* Ryle, Gilbert. *The Concept of Mind*. Hutchinson, 1949.
+* Beavers, John. "On Affectedness." *Natural Language and Linguistic Theory*, vol. 29, no. 2, 2011, pp. 335-70.
+* Moens, Marc, and Mark Steedman. "Temporal Ontology and Temporal Reference." *Computational Linguistics*, vol. 14, no. 2, 1988, pp. 15-28.
+* Kuteva, Tania. "On Identifying an Evasive Gram: Action Narrowly Averted." *Studies in Language*, vol. 22, no. 1, 1998, pp. 113-60.
+* Karttunen, Lauri. "Implicative Verbs." *Language*, vol. 47, no. 2, 1971, pp. 340-58.
+* Talmy, Leonard. *Toward a Cognitive Semantics, Volume 2: Typology and Process in Concept Structuring*. MIT Press, 2000.
+* Freed, Alice F. *The Semantics of English Aspectual Complementation*. D. Reidel, 1979.
+* Dowty, David R. *Word Meaning and Montague Grammar*. D. Reidel, 1979.
+* Vendler, Zeno. "Verbs and Times." *The Philosophical Review*, vol. 66, no. 2, 1957, pp. 143-60.
+* Rappaport Hovav, Malka. "Lexicalized Meaning and the Internal Temporal Structure of Events." *Theoretical and Crosslinguistic Approaches to the Semantics of Aspect*, edited by Susan Rothstein, John Benjamins, 2008, pp. 13-42.
+* Smith, Carlota S. *The Parameter of Aspect*. Kluwer Academic, 1991.
+* Koenig, Jean-Pierre, and Nuttanart Muansuwan. "How to End without Ever Finishing: Thai Semi-Perfectivity." *Journal of Semantics*, vol. 17, no. 2, 2000, pp. 147-82.
+* Bar-el, Leora, et al. "On Non-culminating Accomplishments." *Proceedings of the 35th Annual Meeting of the North East Linguistic Society*, edited by Leah Bateman and Cherlon Ussery, vol. 1, GLSA, 2005, pp. 87-102.
+* Brinton, Laurel J. *The Development of English Aspectual Systems: Aspectualizers and Post-Verbal Particles*. Cambridge UP, 1988.
+* Talmy, Leonard. "Force Dynamics in Language and Cognition." *Cognitive Science*, vol. 12, no. 1, 1988, pp. 49-100.
+* Nadathur, Prerna, and Sven Lauer. "Causal Necessity, Causal Sufficiency, and the Implications of Causative Verbs." *Glossa*, vol. 5, no. 1, 2020, article 49.
+* Rappaport Hovav, Malka, and Beth Levin. "Reflections on Manner/Result Complementarity." *Lexical Semantics, Syntax, and Event Structure*, edited by Malka Rappaport Hovav et al., Oxford UP, 2010, pp. 21-38.
+* Beavers, John, and Andrew Koontz-Garboden. "Manner and Result in the Roots of Verbal Meaning." *Linguistic Inquiry*, vol. 43, no. 3, 2012, pp. 331-69.
+* Pinker, Steven. *Learnability and Cognition: The Acquisition of Argument Structure*. MIT Press, 1989.
+* Kennedy, Christopher, and Louise McNally. "Scale Structure, Degree Modification, and the Semantics of Gradable Predicates." *Language*, vol. 81, no. 2, 2005, pp. 345-81.
+* Kearns, Kate. "Telic Senses of Deadjectival Verbs." *Lingua*, vol. 117, no. 1, 2007, pp. 26-66.
+* Parsons, Terence. *Events in the Semantics of English: A Study in Subatomic Semantics*. MIT Press, 1990.
+* Kratzer, Angelika. "Building Statives." *Proceedings of the Twenty-Sixth Annual Meeting of the Berkeley Linguistics Society*, Berkeley Linguistics Society, 2000, pp. 385-99.
+* Rapp, Irene, and Arnim von Stechow. "*Fast* 'Almost' and the Visibility Parameter for Functional Adverbs." *Journal of Semantics*, vol. 16, no. 2, 1999, pp. 149-204.
+* Beaver, David, and Cleo Condoravdi. "A Uniform Analysis of *Before* and *After*." *Proceedings of Semantics and Linguistic Theory 13*, edited by Robert B. Young and Yuping Zhou, CLC Publications, 2003, pp. 37-54.
+* Sadock, Jerrold M. "On Testing for Conversational Implicature." *Syntax and Semantics 9: Pragmatics*, edited by Peter Cole, Academic Press, 1978, pp. 281-97.
+* Lakoff, George. "Hedges: A Study in Meaning Criteria and the Logic of Fuzzy Concepts." *Journal of Philosophical Logic*, vol. 2, no. 4, 1973, pp. 458-508.
+* Horn, Laurence R. *On the Semantic Properties of Logical Operators in English*. 1972. U of California, Los Angeles, PhD dissertation.
+* Suede, Damon. *Activate: A Thesaurus of Actions & Tactics for Dynamic Genre Fiction*. Evil Mastermind, 2019.
+* Levin, Beth. *English Verb Classes and Alternations: A Preliminary Investigation*. U of Chicago P, 1993.
+* Goldberg, Adele E. *Constructions: A Construction Grammar Approach to Argument Structure*. U of Chicago P, 1995.
+* Hay, Jennifer, et al. "Scalar Structure Underlies Telicity in 'Degree Achievements.'" *Proceedings of Semantics and Linguistic Theory 9*, edited by Tanya Matthews and Devon Strolovitch, CLC Publications, 1999, pp. 127-44.
+* Kennedy, Christopher, and Beth Levin. "Measure of Change: The Adjectival Core of Degree Achievements." *Adjectives and Adverbs: Syntax, Semantics, and Discourse*, edited by Louise McNally and Christopher Kennedy, Oxford UP, 2008, pp. 156-82.
 
 
+* Talmy, Leonard. *Toward a Cognitive Semantics, Volume 1: Concept Structuring Systems*. MIT Press, 2000.
+* Talmy, Leonard. "Fictive Motion in Language and 'Ception.'" *Language and Space*, edited by Paul Bloom et al., MIT Press, 1996, pp. 211-76.
+* Talmy, Leonard. *Toward a Cognitive Semantics, Volume 2: Typology and Process in Concept Structuring*. MIT Press, 2000.
+* Matsumoto, Yo. "Subjective Motion and English and Japanese Verbs." *Cognitive Linguistics*, vol. 7, no. 2, 1996, pp. 183-226.
+* Langacker, Ronald W. "Abstract Motion." *Proceedings of the Twelfth Annual Meeting of the Berkeley Linguistics Society*, Berkeley Linguistics Society, 1986, pp. 455-71.
+* Langacker, Ronald W. *Foundations of Cognitive Grammar, Volume 1: Theoretical Prerequisites*. Stanford UP, 1987.
+* Davidson, Donald. "The Logical Form of Action Sentences." *The Logic of Decision and Action*, edited by Nicholas Rescher, U of Pittsburgh P, 1967, pp. 81-95.
+* Kim, Jaegwon. "Events as Property Exemplifications." *Action Theory*, edited by Myles Brand and Douglas Walton, D. Reidel, 1976, pp. 159-77.
+* Matsumoto, Yo. "How Abstract Is Subjective Motion? A Comparison of Coverage Path Expressions and Access Path Expressions." *Conceptual Structure, Discourse and Language*, edited by Adele E. Goldberg, CSLI Publications, 1996, pp. 359-73.
+* Talmy, Leonard. "How Language Structures Space." *Spatial Orientation: Theory, Research, and Application*, edited by Herbert L. Pick Jr. and Linda P. Acredolo, Plenum Press, 1983, pp. 225-82.
+* Rappaport Hovav, Malka. "Lexicalized Meaning and the Internal Temporal Structure of Events." *Theoretical and Crosslinguistic Approaches to the Semantics of Aspect*, edited by Susan Rothstein, John Benjamins, 2008, pp. 13-42.
+* Lakoff, George, and Mark Johnson. *Metaphors We Live By*. U of Chicago P, 1980.
+* McGlone, Matthew S., and Jennifer L. Harding. "Back (or Forward?) to the Future: The Role of Perspective in Temporal Language Comprehension." *Journal of Experimental Psychology: Learning, Memory, and Cognition*, vol. 24, no. 5, 1998, pp. 1211-23.
+* Pascual, Esther. *Fictive Interaction: The Conversation Frame in Thought, Language, and Discourse*. John Benjamins, 2014.
+* Langacker, Ronald W. "Virtual Reality." *Studies in the Linguistic Sciences*, vol. 29, no. 2, 1999, pp. 77-103.
+* Talmy, Leonard. "Force Dynamics in Language and Cognition." *Cognitive Science*, vol. 12, no. 1, 1988, pp. 49-100.
+* Lakoff, George. "The Contemporary Theory of Metaphor." *Metaphor and Thought*, edited by Andrew Ortony, 2nd ed., Cambridge UP, 1993, pp. 202-51.
+* Jackendoff, Ray. *Semantics and Cognition*. MIT Press, 1983.
+* Lakoff, George, and Mark Turner. *More Than Cool Reason: A Field Guide to Poetic Metaphor*. U of Chicago P, 1989.
+* Langacker, Ronald W. "An Introduction to Cognitive Grammar." *Cognitive Science*, vol. 10, no. 1, 1986, pp. 1-40.
+* Sweetser, Eve. "Role and Individual Interpretations of Change Predicates." *Language and Conceptualization*, edited by Jan Nuyts and Eric Pederson, Cambridge UP, 1997, pp. 116-36.
+* Moore, Kevin Ezra. *The Spatial Language of Time: Metaphor, Metonymy, and Frames of Reference*. John Benjamins, 2014.
+* Matlock, Teenie. "Fictive Motion as Cognitive Simulation." *Memory & Cognition*, vol. 32, no. 8, 2004, pp. 1389-400.
+* Beavers, John. "On Affectedness." *Natural Language and Linguistic Theory*, vol. 29, no. 2, 2011, pp. 335-70.
+* Dixon, R. M. W. *Where Have All the Adjectives Gone? And Other Essays in Semantics and Syntax*. Mouton, 1982.
+* Dowty, David R. *Word Meaning and Montague Grammar*. D. Reidel, 1979.
+* Goldberg, Adele E. *Constructions: A Construction Grammar Approach to Argument Structure*. U of Chicago P, 1995.
+* Karttunen, Lauri. "Implicative Verbs." *Language*, vol. 47, no. 2, 1971, pp. 340-58.
+* Kearns, Kate. "Telic Senses of Deadjectival Verbs." *Lingua*, vol. 117, no. 1, 2007, pp. 26-66.
+* Kennedy, Christopher, and Louise McNally. "Scale Structure, Degree Modification, and the Semantics of Gradable Predicates." *Language*, vol. 81, no. 2, 2005, pp. 345-81.
+* Kövecses, Zoltán. *Metaphor and Emotion: Language, Culture, and Body in Human Feeling*. Cambridge UP, 2000.
+* Levin, Beth. *English Verb Classes and Alternations: A Preliminary Investigation*. U of Chicago P, 1993.
+* Rappaport Hovav, Malka, and Beth Levin. "Reflections on Manner/Result Complementarity." *Lexical Semantics, Syntax, and Event Structure*, edited by Malka Rappaport Hovav et al., Oxford UP, 2010, pp. 21-38.
+* Reddy, Michael J. "The Conduit Metaphor: A Case of Frame Conflict in Our Language about Language." *Metaphor and Thought*, edited by Andrew Ortony, Cambridge UP, 1979, pp. 284-324.
+* Searle, John R. "A Classification of Illocutionary Acts." *Language in Society*, vol. 5, no. 1, 1976, pp. 1-23.
+* Williams, Joseph M. "Synaesthetic Adjectives: A Possible Law of Semantic Change." *Language*, vol. 52, no. 2, 1976, pp. 461-78.
 
+
+* Locke, John. *An Essay Concerning Human Understanding*. London, 1690.
+* Martin, C. B. "Dispositions and Conditionals." *The Philosophical Quarterly*, vol. 44, no. 174, 1994, pp. 1-8.
+* Gibson, James J. *The Ecological Approach to Visual Perception*. Houghton Mifflin, 1979.
+* Johnston, Mark. "Dispositional Theories of Value." *Proceedings of the Aristotelian Society, Supplementary Volumes*, vol. 63, 1989, pp. 139-74.
+* McKitrick, Jennifer. "A Case for Extrinsic Dispositions." *Australasian Journal of Philosophy*, vol. 81, no. 2, 2003, pp. 155-74.
+* Popper, Karl R. "The Propensity Interpretation of Probability." *The British Journal for the Philosophy of Science*, vol. 10, no. 37, 1959, pp. 25-42.
+* Fara, Michael. "Dispositions and Habituals." *Noûs*, vol. 39, no. 1, 2005, pp. 43-82.
+* Mumford, Stephen, and Rani Lill Anjum. *Getting Causes from Powers*. Oxford UP, 2011.
+* Ryle, Gilbert. *The Concept of Mind*. Hutchinson, 1949.
+* Aristotle. "Metaphysics." Translated by W. D. Ross. *The Complete Works of Aristotle: The Revised Oxford Translation*, edited by Jonathan Barnes, vol. 2, Princeton UP, 1984, pp. 1552-728.
+* Johnston, Mark. "How to Speak of the Colors." *Philosophical Studies*, vol. 68, no. 3, 1992, pp. 221-63.
+* Lewis, David. "Finkish Dispositions." *The Philosophical Quarterly*, vol. 47, no. 187, 1997, pp. 143-58.
+* Bird, Alexander. "Dispositions and Antidotes." *The Philosophical Quarterly*, vol. 48, no. 191, 1998, pp. 227-34.
+* Aristotle. "Physics." Translated by R. P. Hardie and R. K. Gaye. *The Complete Works of Aristotle: The Revised Oxford Translation*, edited by Jonathan Barnes, vol. 1, Princeton UP, 1984, pp. 315-446.
+* Newton, Isaac. *Philosophiae Naturalis Principia Mathematica*. London, 1687.
+* Cannon, Walter B. *The Wisdom of the Body*. W. W. Norton, 1932.
+* Prior, Elizabeth W., et al. "Three Theses about Dispositions." *American Philosophical Quarterly*, vol. 19, no. 3, 1982, pp. 251-57.
+* Vetter, Barbara. *Potentiality: From Dispositions to Modality*. Oxford UP, 2015.
+* Milsark, Gary L. *Existential Sentences in English*. 1974. Massachusetts Institute of Technology, PhD dissertation.
+* Carlson, Gregory N. *Reference to Kinds in English*. 1977. U of Massachusetts Amherst, PhD dissertation.
+* Kratzer, Angelika. "Stage-Level and Individual-Level Predicates." *The Generic Book*, edited by Gregory N. Carlson and Francis Jeffry Pelletier, U of Chicago P, 1995, pp. 125-75.
+* Chapin, Paul G. *On the Syntax of Word-Derivation in English*. 1967. Massachusetts Institute of Technology, PhD dissertation.
+* Aronoff, Mark. *Word Formation in Generative Grammar*. MIT Press, 1976.
+* Oltra-Massuet, Isabel. *Deverbal Adjectives at the Interface: A Crosslinguistic Investigation into the Morphology, Syntax and Semantics of -ble*. De Gruyter Mouton, 2014.
+* Wright, Crispin. *Truth and Objectivity*. Harvard UP, 1992.
+* Levin, Beth. *English Verb Classes and Alternations: A Preliminary Investigation*. U of Chicago P, 1993.
+* Marchand, Hans. *The Categories and Types of Present-Day English Word-Formation: A Synchronic-Diachronic Approach*. 2nd ed., C. H. Beck, 1969.
+* Kenny, Anthony. *Will, Freedom and Power*. Basil Blackwell, 1975.
+* Lasnik, Howard, and Robert Fiengo. "Complement Object Deletion." *Linguistic Inquiry*, vol. 5, no. 4, 1974, pp. 535-71.
+* Kennedy, Christopher, and Louise McNally. "Scale Structure, Degree Modification, and the Semantics of Gradable Predicates." *Language*, vol. 81, no. 2, 2005, pp. 345-81.
+* Fine, Kit. "Guide to Ground." *Metaphysical Grounding: Understanding the Structure of Reality*, edited by Fabrice Correia and Benjamin Schnieder, Cambridge UP, 2012, pp. 37-80.
+* Schaffer, Jonathan. "On What Grounds What." *Metametaphysics: New Essays on the Foundations of Ontology*, edited by David J. Chalmers et al., Oxford UP, 2009, pp. 347-83.
+* Armstrong, D. M. *A World of States of Affairs*. Cambridge UP, 1997.
+* Martin, C. B. *The Mind in Nature*. Oxford UP, 2008.
+* Heil, John. *From an Ontological Point of View*. Oxford UP, 2003.
+* Molnar, George. *Powers: A Study in Metaphysics*. Edited by Stephen Mumford, Oxford UP, 2003.
+* Bird, Alexander. *Nature's Metaphysics: Laws and Properties*. Oxford UP, 2007.
+* Hatfield, Elaine, et al. *Emotional Contagion*. Cambridge UP, 1994.
+* Gisborne, Nikolas. *The Event Structure of Perception Verbs*. Oxford UP, 2010.
+* Keyser, Samuel Jay, and Thomas Roeper. "On the Middle and Ergative Constructions in English." *Linguistic Inquiry*, vol. 15, no. 3, 1984, pp. 381-416.
+* Fagan, Sarah M. B. *The Syntax and Semantics of Middle Constructions: A Study with Special Reference to German*. Cambridge UP, 1992.
+* Krifka, Manfred, et al. "Genericity: An Introduction." *The Generic Book*, edited by Gregory N. Carlson and Francis Jeffry Pelletier, U of Chicago P, 1995, pp. 1-124.
+* Goodman, Nelson. *Fact, Fiction, and Forecast*. Harvard UP, 1955.
+* Mumford, Stephen. *Dispositions*. Oxford UP, 1998.
+* Schwitzgebel, Eric. "A Phenomenal, Dispositional Account of Belief." *Noûs*, vol. 36, no. 2, 2002, pp. 249-75.
+* Choi, Sungho, and Michael Fara. "Dispositions." *The Stanford Encyclopedia of Philosophy*, edited by Edward N. Zalta, Fall 2018 ed., Metaphysics Research Lab, Stanford U, 2018, plato.stanford.edu/archives/fall2018/entries/dispositions/.
+* Aikhenvald, Alexandra Y. *Evidentiality*. Oxford UP, 2004.
+* Bauer, Laurie, et al. *The Oxford Reference Guide to English Morphology*. Oxford UP, 2013.
+* Huddleston, Rodney, and Geoffrey K. Pullum. *The Cambridge Grammar of the English Language*. Cambridge UP, 2002.
+* Menéndez-Benito, Paula. "On Dispositional Sentences." *Genericity*, edited by Alda Mari et al., Oxford UP, 2013, pp. 276-92.
+* Plag, Ingo. *Word-Formation in English*. Cambridge UP, 2003.
+
+
+* Frege, Gottlob. "Über Sinn und Bedeutung." *Zeitschrift für Philosophie und philosophische Kritik*, vol. 100, 1892, pp. 25-50.
+* Quine, W. V. "Reference and Modality." *From a Logical Point of View*, Harvard UP, 1953, pp. 139-59.
+* Russell, Bertrand. "On Denoting." *Mind*, vol. 14, no. 56, 1905, pp. 479-93.
+* Partee, Barbara H. "Ambiguous Pseudoclefts with Unambiguous *Be*." *Proceedings of NELS 16*, edited by Stephen Berman et al., GLSA, 1986, pp. 354-66.
+* Frege, Gottlob. "Über Begriff und Gegenstand." *Vierteljahrsschrift für wissenschaftliche Philosophie*, vol. 16, 1892, pp. 192-205.
+* Brachman, Ronald J. "What IS-A Is and Isn't: An Analysis of Taxonomic Links in Semantic Networks." *Computer*, vol. 16, no. 10, 1983, pp. 30-36.
+* Baxter, Donald L. M. "Many-One Identity." *Philosophical Papers*, vol. 17, no. 3, 1988, pp. 193-216.
+* Lewis, David. *Parts of Classes*. Basil Blackwell, 1991.
+* Walton, Kendall L. *Mimesis as Make-Believe: On the Foundations of the Representational Arts*. Harvard UP, 1990.
+* Quine, W. V. "Quantifiers and Propositional Attitudes." *The Journal of Philosophy*, vol. 53, no. 5, 1956, pp. 177-87.
+* Meinong, Alexius. "Über Gegenstandstheorie." *Untersuchungen zur Gegenstandstheorie und Psychologie*, edited by Alexius Meinong, J. A. Barth, 1904, pp. 1-50.
+* Milsark, Gary L. *Existential Sentences in English*. 1974. Massachusetts Institute of Technology, PhD dissertation.
+* Ward, Gregory, and Betty Birner. "Definiteness and the English Existential." *Language*, vol. 71, no. 4, 1995, pp. 722-42.
+* Coventry, Kenny R., and Simon C. Garrod. *Saying, Seeing and Acting: The Psychological Semantics of Spatial Prepositions*. Psychology Press, 2004.
+* Bresnan, Joan. "Locative Inversion and the Architecture of Universal Grammar." *Language*, vol. 70, no. 1, 1994, pp. 72-131.
+* Birner, Betty J. *The Discourse Function of Inversion in English*. Garland, 1996.
+* Brentano, Franz. *Psychologie vom empirischen Standpunkte*. Duncker und Humblot, 1874.
+* Crane, Tim. "Intentional Objects." *Ratio*, vol. 14, no. 4, 2001, pp. 336-49.
+* Jackendoff, Ray. "Mme. Tussaud Meets the Binding Theory." *Natural Language and Linguistic Theory*, vol. 10, no. 1, 1992, pp. 1-31.
+* Fauconnier, Gilles. *Mental Spaces: Aspects of Meaning Construction in Natural Language*. MIT Press, 1985.
+* Hagège, Claude. "Les pronoms logophoriques." *Bulletin de la Société de Linguistique de Paris*, vol. 69, no. 1, 1974, pp. 287-310.
+* Clements, George N. "The Logophoric Pronoun in Ewe: Its Role in Discourse." *Journal of West African Languages*, vol. 10, no. 2, 1975, pp. 141-77.
+* Pollard, Carl, and Ivan A. Sag. "Anaphors in English and the Scope of Binding Theory." *Linguistic Inquiry*, vol. 23, no. 2, 1992, pp. 261-303.
+* Reinhart, Tanya, and Eric Reuland. "Reflexivity." *Linguistic Inquiry*, vol. 24, no. 4, 1993, pp. 657-720.
+* Kuno, Susumu. *Functional Syntax: Anaphora, Discourse, and Empathy*. U of Chicago P, 1987.
+* Zribi-Hertz, Anne. "Anaphor Binding and Narrative Point of View: English Reflexive Pronouns in Sentence and Discourse." *Language*, vol. 65, no. 4, 1989, pp. 695-727.
+* Putnam, Hilary. "The Meaning of 'Meaning.'" *Minnesota Studies in the Philosophy of Science*, vol. 7, 1975, pp. 131-93.
+* Russell, Bertrand. "Knowledge by Acquaintance and Knowledge by Description." *Proceedings of the Aristotelian Society*, vol. 11, 1911, pp. 108-28.
+* Higgins, F. R. *The Pseudo-Cleft Construction in English*. 1973. Massachusetts Institute of Technology, PhD dissertation.
+* Moro, Andrea. *The Raising of Predicates: Predicative Noun Phrases and the Theory of Clause Structure*. Cambridge UP, 1997.
+* Mikkelsen, Line. *Copular Clauses: Specification, Predication and Equation*. John Benjamins, 2005.
+* Heycock, Caroline, and Anthony Kroch. "Pseudocleft Connectedness: Implications for the LF Interface Level." *Linguistic Inquiry*, vol. 30, no. 3, 1999, pp. 365-97.
+* Carnap, Rudolf. *Meaning and Necessity: A Study in Semantics and Modal Logic*. U of Chicago P, 1947.
+* Quine, W. V. "Two Dogmas of Empiricism." *The Philosophical Review*, vol. 60, no. 1, 1951, pp. 20-43.
+* Kripke, Saul A. *Naming and Necessity*. Harvard UP, 1980.
+* Kaplan, David. "Demonstratives." *Themes from Kaplan*, edited by Joseph Almog et al., Oxford UP, 1989, pp. 481-563.
+* Wittgenstein, Ludwig. *Philosophical Investigations*. Translated by G. E. M. Anscombe, Basil Blackwell, 1953.
+* Quine, W. V. "Ontological Relativity." *The Journal of Philosophy*, vol. 65, no. 7, 1968, pp. 185-212.
+* Lakoff, George. *Women, Fire, and Dangerous Things: What Categories Reveal about the Mind*. U of Chicago P, 1987.
+* Donnellan, Keith S. "Reference and Definite Descriptions." *The Philosophical Review*, vol. 75, no. 3, 1966, pp. 281-304.
+* Haspelmath, Martin. *Indefinite Pronouns*. Clarendon Press, 1997.
+* von Fintel, Kai. "Whatever." *Proceedings of Semantics and Linguistic Theory 10*, edited by Brendan Jackson and Tanya Matthews, CLC Publications, 2000, pp. 27-39.
+* Montague, Richard. "The Proper Treatment of Quantification in Ordinary English." *Approaches to Natural Language*, edited by K. J. J. Hintikka et al., D. Reidel, 1973, pp. 221-42.
+
+
+* Martin, C. B. *The Mind in Nature*. Oxford UP, 2008.
+* Heil, John. *From an Ontological Point of View*. Oxford UP, 2003.
+* Armstrong, D. M. *Universals and Scientific Realism*. Cambridge UP, 1978. 2 vols.
+* Ellis, Brian. *Scientific Essentialism*. Cambridge UP, 2001.
+* Locke, John. *An Essay Concerning Human Understanding*. London, 1690.
+
+
+* McKitrick, Jennifer. "A Case for Extrinsic Dispositions." *Australasian Journal of Philosophy*, vol. 81, no. 2, 2003, pp. 155-74.
+* Gibson, James J. *The Ecological Approach to Visual Perception*. Houghton Mifflin, 1979.
+* Johnston, Mark. "Dispositional Theories of Value." *Proceedings of the Aristotelian Society, Supplementary Volumes*, vol. 63, 1989, pp. 139-74.
+* Popper, Karl R. "The Propensity Interpretation of Probability." *The British Journal for the Philosophy of Science*, vol. 10, no. 37, 1959, pp. 25-42.
+* Ryle, Gilbert. *The Concept of Mind*. Hutchinson, 1949.
+* Schwitzgebel, Eric. "A Phenomenal, Dispositional Account of Belief." *Noûs*, vol. 36, no. 2, 2002, pp. 249-75.
+* Kenny, Anthony. *Will, Freedom and Power*. Basil Blackwell, 1975.
+* Molnar, George. *Powers: A Study in Metaphysics*. Edited by Stephen Mumford, Oxford UP, 2003.
+* Martin, C. B. "Dispositions and Conditionals." *The Philosophical Quarterly*, vol. 44, no. 174, 1994, pp. 1-8.
+* Milsark, Gary L. *Existential Sentences in English*. 1974. Massachusetts Institute of Technology, PhD dissertation.
+* Carlson, Gregory N. *Reference to Kinds in English*. 1977. U of Massachusetts Amherst, PhD dissertation.
+* Kratzer, Angelika. "Stage-Level and Individual-Level Predicates." *The Generic Book*, edited by Gregory N. Carlson and Francis Jeffry Pelletier, U of Chicago P, 1995, pp. 125-75.
+* Fara, Michael. "Dispositions and Habituals." *Noûs*, vol. 39, no. 1, 2005, pp. 43-82.
+* Fine, Kit. "Guide to Ground." *Metaphysical Grounding: Understanding the Structure of Reality*, edited by Fabrice Correia and Benjamin Schnieder, Cambridge UP, 2012, pp. 37-80.
+* Schaffer, Jonathan. "On What Grounds What." *Metametaphysics: New Essays on the Foundations of Ontology*, edited by David J. Chalmers et al., Oxford UP, 2009, pp. 347-83.
+* Vetter, Barbara. *Potentiality: From Dispositions to Modality*. Oxford UP, 2015.
+* Prior, Elizabeth W., et al. "Three Theses about Dispositions." *American Philosophical Quarterly*, vol. 19, no. 3, 1982, pp. 251-57.
+* Armstrong, D. M. *A World of States of Affairs*. Cambridge UP, 1997.
+* Martin, C. B. *The Mind in Nature*. Oxford UP, 2008.
+* Heil, John. *From an Ontological Point of View*. Oxford UP, 2003.
+* Bird, Alexander. *Nature's Metaphysics: Laws and Properties*. Oxford UP, 2007.
+* Hatfield, Elaine, et al. *Emotional Contagion*. Cambridge UP, 1994.
+* Bird, Alexander. "Dispositions and Antidotes." *The Philosophical Quarterly*, vol. 48, no. 191, 1998, pp. 227-34.
+
+
+* Gibson, James J. *The Ecological Approach to Visual Perception*. Houghton Mifflin, 1979.
+* Johnston, Mark. "Dispositional Theories of Value." *Proceedings of the Aristotelian Society, Supplementary Volumes*, vol. 63, 1989, pp. 139-74.
+* McKitrick, Jennifer. "A Case for Extrinsic Dispositions." *Australasian Journal of Philosophy*, vol. 81, no. 2, 2003, pp. 155-74.
+* Popper, Karl R. "The Propensity Interpretation of Probability." *The British Journal for the Philosophy of Science*, vol. 10, no. 37, 1959, pp. 25-42.
+* Martin, C. B. "Dispositions and Conditionals." *The Philosophical Quarterly*, vol. 44, no. 174, 1994, pp. 1-8.
+* Chapin, Paul G. *On the Syntax of Word-Derivation in English*. 1967. Massachusetts Institute of Technology, PhD dissertation.
+* Aronoff, Mark. *Word Formation in Generative Grammar*. MIT Press, 1976.
+* Oltra-Massuet, Isabel. *Deverbal Adjectives at the Interface: A Crosslinguistic Investigation into the Morphology, Syntax and Semantics of -ble*. De Gruyter Mouton, 2014.
+* Locke, John. *An Essay Concerning Human Understanding*. London, 1690.
+* Johnston, Mark. "How to Speak of the Colors." *Philosophical Studies*, vol. 68, no. 3, 1992, pp. 221-63.
+* Wright, Crispin. *Truth and Objectivity*. Harvard UP, 1992.
+* Ryle, Gilbert. *The Concept of Mind*. Hutchinson, 1949.
+* Fara, Michael. "Dispositions and Habituals." *Noûs*, vol. 39, no. 1, 2005, pp. 43-82.
+* Kenny, Anthony. *Will, Freedom and Power*. Basil Blackwell, 1975.
+* Martin, C. B. *The Mind in Nature*. Oxford UP, 2008.
+
+
+* Löbner, Sebastian. "German schon – erst – noch: An Integrated Analysis." Linguistics and Philosophy, vol. 12, no. 2, 1989, pp. 167–212.
+* Löbner, Sebastian. "Quantification as a Major Module of Natural Language Semantics." Studies in Discourse Representation Theory and the Theory of Generalized Quantifiers, edited by Jeroen Groenendijk, Dick de Jongh, and Martin Stokhof, Foris Publications, 1987, pp. 53–85.
+* Kamp, Hans, and Christian Rohrer. "Tense in Texts." Meaning, Use, and Interpretation of Language, edited by Rainer Bäuerle, Christoph Schwarze, and Arnim von Stechow, De Gruyter, 1983, pp. 250–69.
+* Kamp, Hans, and Uwe Reyle. From Discourse to Logic: Introduction to Modeltheoretic Semantics of Natural Language, Formal Logic and Discourse Representation Theory. Kluwer Academic Publishers, 1993.
+* van der Auwera, Johan. "'Already' and 'Still': Beyond Duality." Linguistics and Philosophy, vol. 16, no. 6, 1993, pp. 613–53.
+
+Löbner, Sebastian. "Why German Schon and Noch Are Still Duals: A Reply to van der Auwera." Linguistics and Philosophy, vol. 22, no. 1, 1999, pp. 45–107.
+
+van der Auwera, Johan. "Phasal Adverbials in the Languages of Europe." Adverbial Constructions in the Languages of Europe, edited by Johan van der Auwera, with Dónall P. Ó Baoill, Mouton de Gruyter, 1998, pp. 25–145. Empirical Approaches to Language Typology 20-3.
+
+Kay, Paul. "Even." Linguistics and Philosophy, vol. 13, no. 1, 1990, pp. 59–111.
+
+Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators in the Languages of Europe." Language, vol. 87, no. 1, 2011, pp. 3–54.
+
+* Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators in Transeurasian Languages: A Comparison with Europe." Shared Grammaticalization: With Special Focus on the Transeurasian Languages, edited by Martine Robbeets and Hubert Cuyckens, John Benjamins, 2013, pp. 113–46. Studies in Language Companion Series 132.
+* Persohn, Bastian. "German Schon and Noch as Scalar Additives with a Marginality Twist." Journal of Germanic Linguistics, vol. 36, no. 4, 2024, pp. 277–314.
+* Mittwoch, Anita. "The Relationship between Schon/Already and Noch/Still: A Reply to Löbner." Natural Language Semantics, vol. 2, no. 1, 1993, pp. 71–82.
+* Krifka, Manfred. "Alternatives for Aspectual Particles: Semantics of Still and Already." Proceedings of the Twenty-Sixth Annual Meeting of the Berkeley Linguistics Society, Berkeley Linguistics Society, 2000.
+* Beck, Sigrid. "Readings of Scalar Particles: Noch/Still." Linguistics and Philosophy, vol. 43, no. 1, 2020, pp. 1–67.
+
+* Fillmore, Charles J., Paul Kay, and Mary Catherine O'Connor. "Regularity and Idiomaticity in Grammatical Constructions: The Case of Let Alone." Language, vol. 64, no. 3, 1988, pp. 501–38.
+* Israel, Michael. "The Scalar Model of Polarity Sensitivity: The Case of the Aspectual Operators." Negation and Polarity: Syntax and Semantics, edited by Danielle Forget, Paul Hirschbühler, France Martineau, and María-Luisa Rivero, John Benjamins, 1997, pp. 209–30.
+* Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators: Typology and Historical Development." 8th Conference of the Association for Linguistic Typology (ALT8), 25 July 2009, University of California, Berkeley. Presentation.
+* Persohn, Bastian. The Polyfunctionality of 'Still' Expressions: A Cross-Linguistic Exploration. Language Science Press, 2024. Research on Comparative Grammar 4.
+
+* Hursthouse, Rosalind. "Arational actions." The Journal of Philosophy 88.2 (1991): 57-68.
+* Davidson, Donald. "Actions, reasons, and causes." The journal of philosophy 60.23 (1963): 685-700.
+
+* O'Shaughnessy, Brian. The Will: A Dual Aspect Theory. Cambridge UP, 1980. 2 vols.
+* Hornsby, Jennifer. Actions. Routledge and Kegan Paul, 1980.
+* Prichard, H. A. "Acting, Willing, Desiring." Moral Obligation: Essays and Lectures, Clarendon Press, 1949.
+* McCann, Hugh J. "Volition and Basic Action." The Philosophical Review, vol. 83, no. 4, 1974, pp. 451–73.
+* McCann, Hugh J. The Works of Agency: On Human Action, Will, and Freedom. Cornell UP, 1998.
+* Ginet, Carl. On Action. Cambridge UP, 1990.
+* Danto, Arthur C. "Basic Actions." American Philosophical Quarterly, vol. 2, no. 2, 1965, pp. 141–48.
+* Mele, Alfred R. Springs of Action: Understanding Intentional Behavior. Oxford UP, 1992.
+
+* Maine de Biran. Essai sur les fondements de la psychologie. Edited by F. C. T. Moore, Vrin, 2001.
+* James, William. The Principles of Psychology. Henry Holt, 1890. 2 vols.
+* Ricoeur, Paul. Freedom and Nature: The Voluntary and the Involuntary. Translated by Erazim V. Kohák, Northwestern UP, 1966.
+* Kahneman, Daniel. Attention and Effort. Prentice-Hall, 1973. \[replication crisis but]
+* Pacherie, Elisabeth. "The Phenomenology of Action: A Conceptual Framework." Cognition, vol. 107, no. 1, 2008, pp. 179–217.
+* Bayne, Tim. "The Phenomenology of Agency." Philosophy Compass, vol. 3, no. 1, 2008, pp. 182–202.
+* Shepherd, Joshua. The Shape of Agency: Control, Action, Skill, Knowledge. Oxford UP, 2021.
+
+* Hilgard, Ernest R. "The Trilogy of Mind: Cognition, Affection, and Conation." Journal of the History of the Behavioral Sciences, vol. 16, no. 2, 1980, pp. 107–17.
+* Ach, Narziss. Über die Willenstätigkeit und das Denken: Eine experimentelle Untersuchung mit einem Anhange: Über das Hippsche Chronoskop. Vandenhoeck und Ruprecht, 1905.
+* Lewin, Kurt. "Vorsatz, Wille und Bedürfnis." Psychologische Forschung, vol. 7, 1926, pp. 330–85.
+* Kuhl, Julius. "Volitional Mediators of Cognition-Behavior Consistency: Self-Regulatory Processes and Action versus State Orientation." Action Control: From Cognition to Behavior, edited by Julius Kuhl and Jürgen Beckmann, Springer, 1985, pp. 101–28.
+* Wegner, Daniel M. The Illusion of Conscious Will. MIT P, 2002.
 
 [<a href="#206h">Go up to this section's line in the Full Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]

@@ -14723,8 +14723,62 @@ Or, finally, *uncaused*, spontaneous, free, awake, moral, ethical, normative to 
 
 \~\~)\~\~ \[sic]
 
+\[Update: 20261128 --- a bit more below these original references]
+
 * Hursthouse, Rosalind. "Arational actions." The Journal of Philosophy 88.2 (1991): 57-68.
 * Davidson, Donald. "Actions, reasons, and causes." The journal of philosophy 60.23 (1963): 685-700.
+
+**Update 20261128**
+
+Edge of this space, analytically, vis-a-vis phenomenology, is actually maybe even more rich and maybe along multiple dimensions or at least poles (maybe fully separable intention and trying and even purpose/rationale \[in the “end” sense])
+
+messy scratch:
+
+bare trying  
+mere trying  
+bare/pure conation  
+exploratory conation  
+exploratory trying  
+dabbled, played, played at, fiddled with  
+just to see what would happen  
+just to find out what would happen  
+
+just because, just wanted to, just felt like it [nothing further]  
+just wanted to, no reason  
+no reason, just wanted to  
+[effort aimed at something other than success e.g. physical sensation, self-expression, emotional [arational], catharsis, obligation, performative, defiance]  
+[habit, autopilot, automatized]  
+
+bare/mere intention [no plan content yet or ever VERSUS not really trying, barely trying, not trying at all]  
+“singular” intention [no further intention]  
+trying with effort  
+effortless trying  
+effortless spontaneity  
+
+
+* O'Shaughnessy, Brian. The Will: A Dual Aspect Theory. Cambridge UP, 1980. 2 vols.
+* Hornsby, Jennifer. Actions. Routledge and Kegan Paul, 1980.
+* Prichard, H. A. "Acting, Willing, Desiring." Moral Obligation: Essays and Lectures, Clarendon Press, 1949.
+* McCann, Hugh J. "Volition and Basic Action." The Philosophical Review, vol. 83, no. 4, 1974, pp. 451–73.
+* McCann, Hugh J. The Works of Agency: On Human Action, Will, and Freedom. Cornell UP, 1998.
+* Ginet, Carl. On Action. Cambridge UP, 1990.
+* Danto, Arthur C. "Basic Actions." American Philosophical Quarterly, vol. 2, no. 2, 1965, pp. 141–48.
+* Mele, Alfred R. Springs of Action: Understanding Intentional Behavior. Oxford UP, 1992.
+
+* Maine de Biran. Essai sur les fondements de la psychologie. Edited by F. C. T. Moore, Vrin, 2001.
+* James, William. The Principles of Psychology. Henry Holt, 1890. 2 vols.
+* Ricoeur, Paul. Freedom and Nature: The Voluntary and the Involuntary. Translated by Erazim V. Kohák, Northwestern UP, 1966.
+* Kahneman, Daniel. Attention and Effort. Prentice-Hall, 1973. \[replication crisis but]
+* Pacherie, Elisabeth. "The Phenomenology of Action: A Conceptual Framework." Cognition, vol. 107, no. 1, 2008, pp. 179–217.
+* Bayne, Tim. "The Phenomenology of Agency." Philosophy Compass, vol. 3, no. 1, 2008, pp. 182–202.
+* Shepherd, Joshua. The Shape of Agency: Control, Action, Skill, Knowledge. Oxford UP, 2021.
+
+* Hilgard, Ernest R. "The Trilogy of Mind: Cognition, Affection, and Conation." Journal of the History of the Behavioral Sciences, vol. 16, no. 2, 1980, pp. 107–17.
+* Ach, Narziss. Über die Willenstätigkeit und das Denken: Eine experimentelle Untersuchung mit einem Anhange: Über das Hippsche Chronoskop. Vandenhoeck und Ruprecht, 1905.
+* Lewin, Kurt. "Vorsatz, Wille und Bedürfnis." Psychologische Forschung, vol. 7, 1926, pp. 330–85.
+* Kuhl, Julius. "Volitional Mediators of Cognition-Behavior Consistency: Self-Regulatory Processes and Action versus State Orientation." Action Control: From Cognition to Behavior, edited by Julius Kuhl and Jürgen Beckmann, Springer, 1985, pp. 101–28.
+* Wegner, Daniel M. The Illusion of Conscious Will. MIT P, 2002.
+
 
 [<a href="#192a1ah">Go up to this section's line in the Full Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
 
