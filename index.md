@@ -156,6 +156,9 @@ All of these are worth checking out:
 *  1-paragraph summary of whole document [image text; alt text in thread] https://twitter.com/Malcolm_Ocean/status/1574463817177878529
 * https://docs.google.com/document/d/1L7PooFLqaPeNfrs9_sT2JYXSxkJWJr1gP314uHM4ujc/edit (ongoing "in plain english") [Last accessed: 2022-09-01]
 * https://casimirthemantis.substack.com/p/global-wayfinding-at-2000-ish-hours ("Global Wayfinding at ~2000-ish hours: a pit stop/&#8203;self-report \/\/ Also a retrospective." ) [Last accessed: 2026-02-10]
+* https://qchu.substack.com/p/meditation-for-people-who-dont-trust
+* https://globway.top/
+
 
 <span id="hyper-linking-deep-linking-anchor-linking-soft-guarantees"></span> 
 **(hyper)linking/&#8203;(deep)linking/&#8203;(anchor)linking soft guarantees:**
