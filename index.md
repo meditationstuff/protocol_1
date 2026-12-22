@@ -158,6 +158,7 @@ All of these are worth checking out:
 * https://casimirthemantis.substack.com/p/global-wayfinding-at-2000-ish-hours ("Global Wayfinding at ~2000-ish hours: a pit stop/&#8203;self-report \/\/ Also a retrospective." ) [Last accessed: 2026-02-10]
 * https://qchu.substack.com/p/meditation-for-people-who-dont-trust
 * https://globway.top/
+* https://meditationbookdotpage.beauty/
 
 
 <span id="hyper-linking-deep-linking-anchor-linking-soft-guarantees"></span> 
