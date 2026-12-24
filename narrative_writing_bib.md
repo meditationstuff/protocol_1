@@ -2492,4 +2492,21 @@ Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators in the Langua
 * Kuhl, Julius. "Volitional Mediators of Cognition-Behavior Consistency: Self-Regulatory Processes and Action versus State Orientation." Action Control: From Cognition to Behavior, edited by Julius Kuhl and Jürgen Beckmann, Springer, 1985, pp. 101–28.
 * Wegner, Daniel M. The Illusion of Conscious Will. MIT P, 2002.
 
+* Löbner, Sebastian. "Definite associative anaphora." manuscript) 1998.
+* Löbner, Sebastian. "Concept types and determination." Journal of semantics 28.3 (2011): 279-333.
+
+* Landau, Idan. The locative syntax of experiencers. MIT press, 2009.
+* Allen, Cynthia L. Case marking and reanalysis: Grammatical relations from Old to Early Modern English. Clarendon Press, 1999.
+
+* Altshuler, Daniel (2016). Events, States and Times: An Essay on Narrative Discourse in English. De Gruyter. Chapter 4
+* Altshuler, Daniel, and Roger Schwarzschild (2013). Correlating Cessation with Double Access. Proceedings of the Amsterdam Colloquium.
+* Vostrikova, Ekaterina (2025). Simultaneous readings of past-under-past in Russian. Proceedings of Sinn und Bedeutung 29, 1609–1626.
+* Kusliy, Petr, and Ekaterina Vostrikova (2025). Discontinuous past: a semantic account. Proceedings of Sinn und Bedeutung 29, 825–842.
+* Abusch, Dorit. "Sequence of Tense and Temporal *De Re*." *Linguistics and Philosophy*, vol. 20, no. 1, 1997, pp. 1–50.
+* Altshuler, Daniel, et al. "On Double Access, Cessation and Parentheticality." *Proceedings of SALT 25*, edited by Sarah D'Antonio et al., 2015, pp. 18–37.
+* Bary, Corien, and Daniel Altshuler. "Double Access." *Proceedings of Sinn und Bedeutung 19*, edited by Eva Csipak and Hedde Zeijlstra, 2015, pp. 89–106.
+* Klecha, Peter. "A Formal Pragmatic Account of Double Access." *Proceedings of Sinn und Bedeutung 22*, edited by Uli Sauerland and Stephanie Solt, vol. 2, 2018, pp. 19–36.
+*  Ogihara, Toshiyuki. "Double-Access Sentences and Reference to States." *Natural Language Semantics*, vol. 3, no. 2, 1995, pp. 177–210.
+*  Schlenker, Philippe. "Sequence Phenomena and Double Access Readings Generalized: Two Remarks on Tense, Person, and Mood." *The Syntax of Time*, edited by Jacqueline Guéron and Jacqueline Lecarme, MIT Press, 2004, pp. 555–95.
+
 [<a href="#206h">Go up to this section's line in the Full Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
