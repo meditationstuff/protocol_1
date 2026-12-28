@@ -197,7 +197,7 @@ an imprint is "just" sensory memory with some associated interpretation. like re
 
 ### Unwanted receiving happens through inappropriately open ports, generally speaking. There's sort of an analogue to inappropriate sending. One finds inappropriate sending in a very similar way to finding inappropriate or unwanted receiving, as discussed above (cf. finding one's way back, generally).
 
-One thing to keep in in mind is that inappropriate sending maybe or maybe not tends to have a bit more "not conceptualized as such" and a bit more "this is how things should be" than inappropriate receiving.
+One thing to keep in mind is that inappropriate sending maybe or maybe not tends to have a bit more "not conceptualized as such" and a bit more "this is how things should be" than inappropriate receiving.
 
 That is, sometimes a port is open because a person has a confusion about who is who, that is they might think they're receiving from themselves or impersonally receiving from the universe. And also sometimes a port is open because a part of the person "believes"/&#8203;anticipates/&#8203;expects/&#8203;etc. that they need to keep that port open, because that's how the world works, or that's how they get love, or that's how they stay safe, or that's how love works and how love must work, etc.
 
@@ -212,7 +212,7 @@ Though, sometimes it's possible to catch things early. It can be very, very, ver
 
 ### Sending plus receiving sort of exist on a continuum between analog and digital. Closer to the analog side we have imprints that tend to be formatted in the language of the receiver and tend to be more embedded and encysted. Passive reception is closer to the analog side. Analog, here, means something like less symbolic, more needing to be interpreted. For better and worse, achieving digital sending and receiving involves something that could be called a "handshake" or the relatively ongoing maintenance of a handshake.
 
-This term is a bit vague and may be used an some neighboring ways, too, but for here I'll try saying that a handshake is when the sender and receiver are speaking the same actively and dynamically negotiated language, making relatively high-fidelity, high-bandwidth communication possible. What's being received has needs fewer steps to be integrated, including zero-step, and, generally speaking, if not zero-step, the integration steps have sort of been pre-decided by the receiver as part of the the negotiation of the communication language. 
+This term is a bit vague and may be used an some neighboring ways, too, but for here I'll try saying that a handshake is when the sender and receiver are speaking the same actively and dynamically negotiated language, making relatively high-fidelity, high-bandwidth communication possible. What's being received has needs fewer steps to be integrated, including zero-step, and, generally speaking, if not zero-step, the integration steps have sort of been pre-decided by the receiver as part of the negotiation of the communication language. 
 
 As with ports, which are dynamic and high-dimensional, "language," here, is used in a similar way.
 

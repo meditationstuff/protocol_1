@@ -871,7 +871,7 @@ Thus.
 
 # <span id="106auxiliary"></span><a id="change-an-intention-plan-or-goal" href="#change-an-intention-plan-or-goal">change an intention, plan, or goal:</a>
 
-Thus. Change what you’re going to do, if you can (at this time). You might see if, unforcily, you can have the change be effortlessly, unreflectively stable, until you you fulfill it or it makes sense to modify it. (The change might be an addition, removal, or modification of an existing intention, plan, or goal.)
+Thus. Change what you’re going to do, if you can (at this time). You might see if, unforcily, you can have the change be effortlessly, unreflectively stable, until you fulfill it or it makes sense to modify it. (The change might be an addition, removal, or modification of an existing intention, plan, or goal.)
 
 
 
@@ -2963,7 +2963,7 @@ Gently, gently, temporarily, provisionally try on the idea that there are no peo
 
 # <span id="359auxiliary"></span><a id="no-things" href="#no-things">no things:</a>
 
-Provisionally try on the the idea that there are no things, no objects, not even any stuff :scream: , but everything else is exactly the same. What now?
+Provisionally try on the idea that there are no things, no objects, not even any stuff :scream: , but everything else is exactly the same. What now?
 
 
 
@@ -7228,7 +7228,7 @@ Ask, what within was the origin that gave rise to multiple X’s?
 
 # <span id="863auxiliary"></span><a id="look-without-looking" href="#look-without-looking">look without looking:</a>
 
-Ask, is there a way to look at it without looking at it? A way to circle around to to be indirect?
+Ask, is there a way to look at it without looking at it? A way to circle around it to be indirect?
 
 
 
