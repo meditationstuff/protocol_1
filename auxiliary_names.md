@@ -215,7 +215,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="203auxiliary_names" href="#want-everything-h">want everything [h]</a>
 * <a id="204auxiliary_names" href="#want-nothing-h">want nothing [h]</a>
 * <a id="205auxiliary_names" href="#disclaim-and-reclaim-volitionality">disclaim (and reclaim) volitionality</a>
-* <a id="206auxiliary_names" href="#take-a-break">take a break</a>
+* <a id="206auxiliary_names" href="#206auxiliary">take a break</a>
 * <a id="207auxiliary_names" href="#listen">listen</a>
 * <a id="208auxiliary_names" href="#imagine-hallucinate">imagine/hallucinate</a>
 * <a id="209auxiliary_names" href="#desire-factoring">desire factoring</a>
@@ -267,7 +267,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="255auxiliary_names" href="#look-at-the-back-of-you-head-after-headless-way">look at the back of you head</a>
 * <a id="256auxiliary_names" href="#be-pop-zen">be (pop?) zen</a>
 * <a id="257auxiliary_names" href="#stop-trying-to-escape-the-now">stop trying to escape the now</a>
-* <a id="258auxiliary_names" href="#take-a-break">take a break</a>
+* <a id="258auxiliary_names" href="#258auxiliary">take a break</a>
 * <a id="259auxiliary_names" href="#collect-simultaneous-attentional-objects">collect simultaneous attentional objects</a>
 * <a id="260auxiliary_names" href="#ghost-energy-body">ghost/energy body</a>
 * <a id="261auxiliary_names" href="#acceptance">acceptance</a>
@@ -277,7 +277,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="265auxiliary_names" href="#inability-can-t-ability-can">inability/can’t/ability/can</a>
 * <a id="266auxiliary_names" href="#stimulate-all-your-senses-a">stimulate all your senses [a]</a>
 * <a id="267auxiliary_names" href="#minimize-sensory-input-a">minimize sensory input [a]</a>
-* <a id="268auxiliary_names" href="#shackles">shackles</a>
+* <a id="268auxiliary_names" href="#268auxiliary">shackles</a>
 * <a id="269auxiliary_names" href="#exertion-ae">exertion [ae]</a>
 * <a id="270auxiliary_names" href="#don-t-despair-j">don’t despair [j]</a>
 * <a id="271auxiliary_names" href="#dwell-in-unknowing-uncertainty-confusion-j">dwell in unknowing/uncertainty/confusion [j]</a>
@@ -507,7 +507,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="495auxiliary_names" href="#check-in-with-yourself-h">check in with yourself [h]</a>
 * <a id="496auxiliary_names" href="#underthink-d">underthink [d]</a>
 * <a id="497auxiliary_names" href="#think-ahead-d">think ahead [d]</a>
-* <a id="498auxiliary_names" href="#don-t-overthink-things-jd">don’t overthink things [jd]</a>
+* <a id="498auxiliary_names" href="#498auxiliary">don’t overthink things [jd]</a>
 * <a id="499auxiliary_names" href="#surrender-jd">surrender [jd]</a>
 * <a id="500auxiliary_names" href="#allow-jd">allow [jd]</a>
 * <a id="501auxiliary_names" href="#be-patient-jd">be patient [jd]</a>
@@ -740,13 +740,13 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="728auxiliary_names" href="#premises">premises</a>
 * <a id="729auxiliary_names" href="#conclusions-s">conclusions(s)</a>
 * <a id="730auxiliary_names" href="#upstream-implications-inferences">upstream implicatoins/inferences</a>
-* <a id="731auxiliary_names" href="#mechanism">mechanism</a>
+* <a id="731auxiliary_names" href="#731auxiliary">mechanism</a>
 * <a id="732auxiliary_names" href="#intrinsic-motivation">intrinsic motivation</a>
 * <a id="733auxiliary_names" href="#someone-else">someone else</a>
 * <a id="734auxiliary_names" href="#first-feel">first feel</a>
 * <a id="735auxiliary_names" href="#age">age</a>
 * <a id="736auxiliary_names" href="#spend-time-with-the-parts-that-feel-younger">spend time with the parts that feel younger</a>
-* <a id="737auxiliary_names" href="#how">how</a>
+* <a id="737auxiliary_names" href="#737auxiliary">how</a>
 * <a id="738auxiliary_names" href="#let-it-come-to-you">let it come to you</a>
 * <a id="739auxiliary_names" href="#exhaustivity">exhaustivity</a>
 * <a id="740auxiliary_names" href="#binaries-and-mutual-exclusivities">binaries and mutual exclusivities</a>
@@ -768,7 +768,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="756auxiliary_names" href="#walk-five-miles">walk five miles</a>
 * <a id="757auxiliary_names" href="#why-not-already">why not already</a>
 * <a id="758auxiliary_names" href="#safe-to-know-to-understand-to-look-to-be-able-to-te">safe to know, to understand, to look, to be able to tell</a>
-* <a id="759auxiliary_names" href="#solve-or-dissolve">solve or dissolve</a>
+* <a id="759auxiliary_names" href="#759auxiliary">solve or dissolve</a>
 * <a id="760auxiliary_names" href="#right-here-right-now-says">right here, right now says</a>
 * <a id="761auxiliary_names" href="#let-a-bodypart-come-to-you">let a bodypart come to you</a>
 * <a id="762auxiliary_names" href="#waiting-here-and-now-things-come-to-you-periphery">waiting, here and now, things come to you, periphery</a>
@@ -876,7 +876,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="864auxiliary_names" href="#look-without-pushing-and-periphery">look without pushing and periphery</a>
 * <a id="865auxiliary_names" href="#adult-new-old-percentages">adult/new/old percentages</a>
 * <a id="866auxiliary_names" href="#light-intention">light intention</a>
-* <a id="867auxiliary_names" href="#age">age</a>
+* <a id="867auxiliary_names" href="#867auxiliary">age</a>
 * <a id="868auxiliary_names" href="#after-infinite-self-care">after infinite self-care</a>
 * <a id="869auxiliary_names" href="#subtle-energy">subtle energy</a>
 * <a id="870auxiliary_names" href="#really-actually-truly-want">really/&#8203;actually/&#8203;truly want [\*]</a>
