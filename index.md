@@ -15530,7 +15530,30 @@ See also:
 
 # <span id="175"></span><a id="teaching" href="#teaching">teaching:</a>
 
-[This (super)section intentionally left blank. Scroll down for the contentful subsections!]
+**20261229** This (super)section WAS intentionally left blank, but I wanted to flag some limited (anec)data:
+
+It does seem like some people are "protocol natives," as an archetype where it just works better than anything they've tried before (so, for people who've tried other things). But, it may be the case that for some people, even aside from the preliminary/&#8203;auxiliary practices, some people might find value starting with:
+
+* Feldenkrais (e.g. the Awareness Through Movement book)
+* Alexander Technique
+* \[so-called] Trauma Releasing Exercises (TRE), see e.g. www.reddit.com/longtermTRE
+
+TRE especially. How many subreddits have "longterm" bolted on to an acronym? Sounds like meditation.
+
+The good parts of both of these are to my mind fully and completely woven already throughout this document, and I would level ALL SORTS OF CRITIQUES at each of these. But, empirically, they do seem to be a "protocol entry point" for some people.
+
+All warnings of this document apply to both of the above, for my part.
+
+So, in any case, they could be considered preliminary/&#8203;auxiliary practices, can be used with the meta protocol, can be seamlessly-&#8203;fine-&#8203;grain-&#8203;mixed-&#8203;and-&#8203;interleaved with anything in this document, and so on.
+
+Also in any case, plenty of the language in this document is isomorphic to language found in the above, and I still think it's fine to not go down those rabbit holes. But, as always, if anything speaks to you, try it!!!
+
+A long time ago, I spent a lot of time with "energy work" (most or all of which I had to "undo"), massage therapy "palpation guidebooks," finding every muscle in my body (over-&#8203;reifying), or whatever. And so it's possible there's a hidden sometimes-prerequisite there that didn't get fully reflected in this document, or at least as well as it could be, or not.
+
+Practioner data is sparse, so I just thought it important to call out these maybe-patterns. And this section was maybe not the best place to do it.
+
+Thank you to the people I've talked to about this. All mistakes my own. Would credit/&#8203;hat-tip here.
+
 
 [<a href="#175h">Go up to this section's line in the Full Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
 
@@ -17185,7 +17208,7 @@ In some ways the document might have the implicit premise of "thinking and rigor
 * Davidson, Donald. "Actions, reasons, and causes." The journal of philosophy 60.23 (1963): 685-700.
 * J. David Velleman, “On the Aim of Belief”. The Possibility of Practical Reason. 244-281. 2014.
 * Bessis, David. Mathematica: A secret world of intuition and curiosity. Yale University Press, 2024.
-
+* Schechtman, Marya. The constitution of selves. Cornell university press, 2007.
 
 [<a href="#193h">Go up to this section's line in the Full Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
 

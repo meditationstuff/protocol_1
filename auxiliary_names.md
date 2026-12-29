@@ -8,6 +8,8 @@ For information on what the preliminary/auxiliary practices are and how to use t
 
 <a id="95h" href="#95">preliminary/auxiliary practices</a>
 
+<a href="#teaching">See also: other "external" practices as entry points and pith instructions</a>
+
 ## The list:
 
 * <a id="1auxiliary_names" href="#do-less">do less</a>

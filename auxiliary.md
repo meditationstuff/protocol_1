@@ -1,5 +1,7 @@
 # <span id="195"></span><a id="appendix-2-preliminary-auxiliary-practices-full" href="#appendix-2-preliminary-auxiliary-practices-full">appendix 2: preliminary/auxiliary practices (full)</a>
 
+<a href="#teaching">See also: other "external" practices as entry points and pith instructions</a>
+
 This appendix the full contents of the preliminary/auxiliary practices. For the names of the preliminary/auxiliary practices, only, see this appendix:
   
 [<a href="#194">appendix 1: preliminary/auxiliary practices (names only)</a>]

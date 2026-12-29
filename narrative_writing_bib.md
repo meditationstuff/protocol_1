@@ -2498,6 +2498,8 @@ Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators in the Langua
 * Landau, Idan. The locative syntax of experiencers. MIT press, 2009.
 * Allen, Cynthia L. Case marking and reanalysis: Grammatical relations from Old to Early Modern English. Clarendon Press, 1999.
 
+* Altshuler, Daniel, and Roger Schwarzschild. "Moment of change, cessation implecatures and simultaneous readings." Proceedings of sinn und bedeutung. Vol. 17. 2013.
+* Iatridou, Sabine, Elena Anagnostopoulou, and Roumyana Izvorski. "Observations about the form and meaning of the perfect." Current Studies in Linguistics Series 36 (2001): 189-238.
 * Altshuler, Daniel (2016). Events, States and Times: An Essay on Narrative Discourse in English. De Gruyter. Chapter 4
 * Altshuler, Daniel, and Roger Schwarzschild (2013). Correlating Cessation with Double Access. Proceedings of the Amsterdam Colloquium.
 * Vostrikova, Ekaterina (2025). Simultaneous readings of past-under-past in Russian. Proceedings of Sinn und Bedeutung 29, 1609–1626.
@@ -2508,5 +2510,7 @@ Gast, Volker, and Johan van der Auwera. "Scalar Additive Operators in the Langua
 * Klecha, Peter. "A Formal Pragmatic Account of Double Access." *Proceedings of Sinn und Bedeutung 22*, edited by Uli Sauerland and Stephanie Solt, vol. 2, 2018, pp. 19–36.
 *  Ogihara, Toshiyuki. "Double-Access Sentences and Reference to States." *Natural Language Semantics*, vol. 3, no. 2, 1995, pp. 177–210.
 *  Schlenker, Philippe. "Sequence Phenomena and Double Access Readings Generalized: Two Remarks on Tense, Person, and Mood." *The Syntax of Time*, edited by Jacqueline Guéron and Jacqueline Lecarme, MIT Press, 2004, pp. 555–95.
+
+
 
 [<a href="#206h">Go up to this section's line in the Full Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
