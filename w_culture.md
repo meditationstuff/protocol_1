@@ -103,9 +103,9 @@ Compensation is fractally self-similar. That is, micro-compensation produces lar
 
 Compensation can produce occlusion. Occlusion is when tubes are not and cannot easily or quickly become junctured awareness tubes.
 
-Large-scale compensation and occlusion produces personality layers. If experience happens too quickly, too surprisingly, or too traumatically than personality layers are more likely to form.
+Large-scale compensation and occlusion produces personality layers. If experience happens too quickly, too surprisingly, or too traumatically then personality layers are more likely to form.
 
-So, someone can have childhood confusions or uncertainties or inabilities and/or (by defintion unhealed) hurts and traumas, and, on top of those, have adult-style regulation. (That adult-style regulation will be crippled in many ways because of the excessive cost of compensation. That person might read lots of books on e.g. relationships, but, without delayering, their relating might remain laborious and "unnatural.")
+So, someone can have childhood confusions or uncertainties or inabilities and/or (by definition unhealed) hurts and traumas, and, on top of those, have adult-style regulation. (That adult-style regulation will be crippled in many ways because of the excessive cost of compensation. That person might read lots of books on e.g. relationships, but, without delayering, their relating might remain laborious and "unnatural.")
 
 Because of mimesis, love, power, and technology, compensation and layering can extend to groups, cultures, and society. There are global-scale cultural layers, in part produced through famine, colonization, war, etc., as well as locally adaptive but global maladaptive traditions of child-rearing, etc.
 
@@ -117,13 +117,13 @@ Individual and group practice can de-layer and de-compensate, solving problems w
 
 Layering and occlusion can make it very hard to turn tubes into junctured awareness tubes. But, sensation and actuation, the inputs and outputs of tubes can’t be blocked. Sensation is always happening for all of a person’s tubes, at every layer. And actuation is always happening at the termination of every tube.
 
-If an adult has childhood confusions or uncertainties or inabilities and/or (by defintion unhealed) hurts and traumas in their system, then this can be problematic because that childhood self can be triggered. And then that person’s behavior, in a particular situation, will have behaviors reminiscient of childhood, which can be inappropriate, maladaptive, or dangerous to relationships or livelihood. So this must be careful managed.
+If an adult has childhood confusions or uncertainties or inabilities and/or (by definition unhealed) hurts and traumas in their system, then this can be problematic because that childhood self can be triggered. And then that person’s behavior, in a particular situation, will have behaviors reminiscent of childhood, which can be inappropriate, maladaptive, or dangerous to relationships or livelihood. So this must be careful managed.
 
 A person manages always-triggerable lower layers by reducing the scope of their lives (never entering particular situations), creating controlled situations (only entering situations that they themselves have carefully prearranged), managing attention in situations (carefully using actuation to manage the sensation stream), or arranging temporary compensatory sinks (teeth-gritting, white-knuckling, stomach-clenching, etc.). [An alternative, of course, if resources are available, is to take the time to naturalize layer after layer, to find noncompensatory solutions and thereby widening the scope of life.]
 
 A person will have learned to manage some of their lower layers. But, typically, many layers (and "pockets") will not be well-managed. A further complication is that lower layers, while not always, tend to be occluded and so can be affected outside of awareness and those effects may be hard to infer from downstream, ramified experiences. In short, it’s possible for vulnerable lower layers to become traumatized or further traumatized. (A way to restate this is that tubes can be receiving input from the outside world, but that reception and its proximal downstream effects might be outside personal awareness (though potentially evident in behavior that's observable by other people), and distal downstream effects (eventually, in milliseconds to days) *will* be in personal awareness, though not connected to the relevant (maybe high-dimensional, thin-slice) "causes" from the world. Over time, a person gets ever-better at connecting inputs/causes to effects.)
 
-It gets worse in that everyone, at all layers have both functional ontologies as well as remaining blooming, buzzing confusion (as per William James). That is, everyone has patterns of input that can produce hard to predict effects in the system. This is a further dimension of vulnerabilitiy.
+It gets worse in that everyone, at all layers have both functional ontologies as well as remaining blooming, buzzing confusion (as per William James). That is, everyone has patterns of input that can produce hard to predict effects in the system. This is a further dimension of vulnerability.
 
 To explain further, when we were at our youngest, while we have genetic predisposition towards certain types of interpretations, the world doesn’t come pre-given. We have to assemble feeling, sound, light, touch, etc., into appearances, inferred objects, causal relations, and proactive management of self and environment. Prior to this, and always alongside this, there is blooming, buzzing confusion. There is "static," "noise" limning the edges of experience and even shot through all of experience, the "feel of reality."
 
@@ -133,7 +133,7 @@ To explain further, when we were at our youngest, while we have genetic predispo
 
 And, so, this static, this noise, this blur that colors everything, and it comes in layers, there is some at every layer—this is the domain of shamans, of magick, of the siddhis, of the powers.
 
-Western and so-called "universal culture" has factored away much of this blur into legible ontologies and compenstory pockets.
+Western and so-called "universal culture" has factored away much of this blur into legible ontologies and compensatory pockets.
 
 But consider, childhood fears—monsters, ghosts, etc. Consider cultural and religious—demons, hells, etc. Consider childhood extremity—terror, loss of control, disregulation, bullying, abuse, violence, hatred.
 
@@ -195,7 +195,7 @@ In all of these cases, sexual, control, revenge, the person is cultivating the t
 
 It would be a much better world if people’s sexual fantasies stayed safely inside our heads, but unfortunately this isn’t always the case. And that’s pretty intense, but it seems to be true. The worst of this, here, is perhaps "community sexual predators" that are somehow "more effective or successful than they should be."
 
-Moving on from "deliberate and unreflective," pickup artistrty (PUA), "business influence," and "persuasion" type books are in a gray area between "unreflective" and "reflective." The person is systematically cultivating *something* but the ontology is pretty intrisically low-key, relatively speaking, as compared to sexual stuff or what follows below.
+Moving on from "deliberate and unreflective," pickup artistry (PUA), "business influence," and "persuasion" type books are in a gray area between "unreflective" and "reflective." The person is systematically cultivating *something* but the ontology is pretty intrinsically low-key, relatively speaking, as compared to sexual stuff or what follows below.
 
 In "deliberate and reflective" proper, these are people that are reading spellbooks or doing chaos magic or summoning demons or dabbling in curses and in any case deliberately seeking to influence people for personal gain. There are cringy and toothless versions of this, and there are very, very terrible versions of this. Remember, all of this has naturalistic explanations, but the layers of the mind reify things and we experience it as real. And it can drive up blood pressure and cause heart attacks and stroke, subtly or grossly reduce quality of life forever, drive people insane, tear communities apart, etc. And, all the while, there is gaslighting and self-gaslighting that that isn’t what’s happening.
 
@@ -211,7 +211,7 @@ A final note is that, if you’re trying to influence people at all, if you have
 
 And if you’ve been cultivating, ruminating, working over, developing in/on/over anything that in some way involves thinking, other people, or influencing other people, then you’ve likely got something either full-on dark wizardy or something that could easily be converted over to dark-wizard-ness with the right push.
 
-This section is not to normalize the above, though. ("Oh, he’s saying everyone is a dark wizard, ok, so it’s not that bad.") This section is a warning. In other words, if you don’t think you can’t have "things that are that bad" in you, or you don’t think things in you will bleed out into the world, or you are "good at mind stuff" or "good at ethical interaction," then you should probably be very careful. These are all surfaces areas for you to do unrelfective harm. And doing transformative practices can make things worse, in the short-term or for a long time.
+This section is not to normalize the above, though. ("Oh, he’s saying everyone is a dark wizard, ok, so it’s not that bad.") This section is a warning. In other words, if you don’t think you can’t have "things that are that bad" in you, or you don’t think things in you will bleed out into the world, or you are "good at mind stuff" or "good at ethical interaction," then you should probably be very careful. These are all surfaces areas for you to do unreflective harm. And doing transformative practices can make things worse, in the short-term or for a long time.
 
 If you see yourself as a helper or a healer, this is also a yellow flag. Often "helping" or "healing" can contain perversity, not just good but also harm. And the goodness makes it harder to see the harm.
 
@@ -225,13 +225,13 @@ You have to be ready to isolate yourself, to walk away, and sometimes you should
 
 # <span id="39"></span><a id="part-7-healers" href="#part-7-healers">part 7; healers:</a>
 
-Healers, bodyworkers, energy healers, reiki practioners, healing touch practitioners, qigong practitioners, exorcists, shamans, etc., can be great. Keep in mind that there is a vast range of skill. Some people are completely ineffectual. Some are very effective but cause both harm and good things at the same time. The rare individual with decades of (lineage?) training and experience is excellent. (And some "healers" are dependancy-inducing predators.)
+Healers, bodyworkers, energy healers, reiki practitioners, healing touch practitioners, qigong practitioners, exorcists, shamans, etc., can be great. Keep in mind that there is a vast range of skill. Some people are completely ineffectual. Some are very effective but cause both harm and good things at the same time. The rare individual with decades of (lineage?) training and experience is excellent. (And some "healers" are dependancy-inducing predators.)
 
 Minds are vast, people have weird beliefs, and the mind makes it real. Healers work in different paradigms and so there can be ontology shear and effect shear. Healers might have different beliefs than you (and your mind) about what changes are good and bad, and when, and why, and how. Healers will have their own blindspots and malevolent layered intentions. Healers can sometimes pick up lots of bad stuff from people they’re trying to heal (or teachers that they’ve worked with) that they haven’t entirely cleared themselves. And then they can pass it on to you. And sometimes healers can have bad days where they’re mean and ill-willed.
 
 If someone has been practicing for decades and you can talk to other people they’ve worked with who say good things, then they might be a good fit for you. If someone has seemingly produced miracles (they’ve gotten a stroke victim to walk again or otherwise given someone their life back) but they seem creepy to you, then it might be better to stay away. (Most reading this will not be in need a miracle that they cannot ultimately produce themselves, possibly on a faster timeline with less resources.)
 
-Generally speaking, for serious meditators, there are very quickly diminishing returns for working with healers. Meditation is essentially self-sufficient, self-healing that "goes all the way," all things being equal. Sometimes a healer can get you out of a rut or help you deal with an acute issue. Often, maybe almost always, you’ll have to rework whatever they did, in the future. Maybe almost always, what healers do are just a temporary patch, for a serious medtitator. (For non-meditators a "patch" can be life-saving. Just different needs for different life trajectories.) So, sometimes it’ll be net good and sometimes net bad.
+Generally speaking, for serious meditators, there are very quickly diminishing returns for working with healers. Meditation is essentially self-sufficient, self-healing that "goes all the way," all things being equal. Sometimes a healer can get you out of a rut or help you deal with an acute issue. Often, maybe almost always, you’ll have to rework whatever they did, in the future. Maybe almost always, what healers do are just a temporary patch, for a serious meditator. (For non-meditators a "patch" can be life-saving. Just different needs for different life trajectories.) So, sometimes it’ll be net good and sometimes net bad.
 
 [<a href="#39h">Go up to this section's line in the Appendix Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
 
@@ -239,7 +239,7 @@ Generally speaking, for serious meditators, there are very quickly diminishing r
 
 It can be hard to assign blame and decide what to do. We all can have layered material that can be vulnerable in idiosyncratic ways. Someone can have a sex or revenge fantasy that they’re barely broadcasting, that wouldn’t affect 95% of people. But, when you’re in a room with them, it does awful stuff to your system. So who’s at fault? In this case mostly nobody, but there’s still the issue that you can’t be in a room with them. It might be both people’s responsibility to change. The person with the fantasy to figure out how it’s bleeding into the world a little bit. And you to figure out why it’s affecting you. But, for one or both of you, that could be hundreds of hours of work (though which will produce all sorts of collateral positive effects along the way), and one or both of you might not currently be systematic meditators.
 
-It gets harder when the content is occluded—one person might be competely unaware that something is bleeding through or that it even exists. Or they might sort of know but reflexively gaslight that it isn’t happening. Or they might be very scared and angry that a) they might be hurting people or b) that their fantasy isn’t actually private.
+It gets harder when the content is occluded—one person might be completely unaware that something is bleeding through or that it even exists. Or they might sort of know but reflexively gaslight that it isn’t happening. Or they might be very scared and angry that a) they might be hurting people or b) that their fantasy isn’t actually private.
 
 To make things even more complicated, people can manufacture or play up harm. They can accuse people of not just being creepy but also being subtly harmful. And sometimes they’ll be right, but it will be low-grade harm, and sometimes they’ll be mistaken, but some part of them, reflectively or unreflectively wants it to be true because it would be convenient if it were true.
 
@@ -247,7 +247,7 @@ To make things even *more* complicated, often people who are vulnerable to what 
 
 This is all very hard.
 
-There is an additional phenomenon of people believing that they are protected by their rationality, reaonabilitiy, belief in science, or strength of will. But, very often, such people will still be affected in occluded layers. And so their behavior will become more harmful, because they themselves have been harmed by something, but they will be resistant or unable to investigate this. And they might also further transfer bad things to other people; they might unknowingly pass bad stuff along. Such people are good candidates for interaction with a healer, if they agree to it.
+There is an additional phenomenon of people believing that they are protected by their rationality, reasonability, belief in science, or strength of will. But, very often, such people will still be affected in occluded layers. And so their behavior will become more harmful, because they themselves have been harmed by something, but they will be resistant or unable to investigate this. And they might also further transfer bad things to other people; they might unknowingly pass bad stuff along. Such people are good candidates for interaction with a healer, if they agree to it.
 
 Another problematic thing that can happen is, when someone becomes a systematic meditator, they can start decompensating in ways that influence occluded material. They might have cycles of increased desperation or neediness that bleeds through in problematic or intense ways. And people who are good-faith trying to become safer to be around, or just better people, can actually become more dangerous to be around for a period of time. This extends to communities as well. For a community of self-transformers, things can get much, much, much worse until things get better—lives can be ruined and communities can get torn apart, even as people just wanted to get better together. All the bad stuff can come out in insidious and explosive ways.
 
@@ -265,7 +265,7 @@ If one is exploring the many protocol with people (see further in the document),
 
 It can be helpful to just leave the room for five minutes, if something is going on, to metabolize it and maybe come back more resilient.
 
-If you feel buzzing or tingling in your body, localized or not, or the air seems "thick" or "shimmery," or the reality of the room seems to become "less," that doesn’t mean something is bad is necesarily happening, but something is probably happening.
+If you feel buzzing or tingling in your body, localized or not, or the air seems "thick" or "shimmery," or the reality of the room seems to become "less," that doesn’t mean something is bad is necessarily happening, but something is probably happening.
 
 But remember the issues with witch hunts, manufactured victimhood, and determining harm. But also remember the reality of gaslighting. If something feels wrong, something is wrong, somewhere.
 
@@ -281,7 +281,7 @@ This is just a conceptual model. The reality of it *feels* different, maybe, som
 
 So the late-stage meditator is mostly de-layered, de-occluded. They have access to most of their stuff, and most of their stuff healed or grown up or a bit wiser. Two particular dimensions are important, here:
 
-The first is the dimension of self-other confusions. We can pick up stuff from other people and think it’s ours, think that it is us. And this becomes actuation just like everything else in our system. That part of us literally thinks its an extension of the other person, it feels like the other person from the inside. Any part of us that’s a little bit confused about self versus other can acquire "otherness" at any point during our lives. Over time, the systematic meditator helps their parts realize who they belong to and to realize that they only have to be themselves. Those parts, all things being equal, become "invulnerable" to future otherwise potential incidents of self-other confusion.
+The first is the dimension of self-other confusions. We can pick up stuff from other people and think it’s ours, think that it is us. And this becomes actuation just like everything else in our system. That part of us literally thinks it's an extension of the other person, it feels like the other person from the inside. Any part of us that’s a little bit confused about self versus other can acquire "otherness" at any point during our lives. Over time, the systematic meditator helps their parts realize who they belong to and to realize that they only have to be themselves. Those parts, all things being equal, become "invulnerable" to future otherwise potential incidents of self-other confusion.
 
 (Remember, you’ll always be bathed in the stuff, all the time. But it becomes information instead of influence.)
 
@@ -289,7 +289,7 @@ The second dimension is that of goodness/badness inversions. Sometimes we think 
 
 So self/other confusions and good/bad inversions can be abstractly considered as the main sources or enablers of subtle interpersonal disendorsed effects.
 
-(You may wish to temporarily skip to "part 17; the quiet interaction and the beauty of subtle interpersonal effects" before moving foward.)
+(You may wish to temporarily skip to "part 17; the quiet interaction and the beauty of subtle interpersonal effects" before moving forward.)
 
 [<a href="#42h">Go up to this section's line in the Appendix Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
 
@@ -315,11 +315,11 @@ So charismatic cult leaders, or whatever, really are doing something especially 
 
 If:
 
-you find yourself tongue-tied, stupified, unable to argue with someone. And they’re charismatic.
+you find yourself tongue-tied, stupefied, unable to argue with someone. And they’re charismatic.
 
 And/or they make you feel sometimes incredibly good and sometimes worthless, like you and your entire life and anything you’ve ever done or will ever do again is worthless. Or that they are the only way to get X.
 
-And if you do manage to argue, and they even don’t dismiss what you said, and even say it back to you in almost your own words, and it seems like they’re being reasonable, and something wrong still happens, you lose track of what you were going to say, or your "words get damaged," and you still find yourself tongue-tied, stupified, or ultimately unable to argue with someone.
+And if you do manage to argue, and they even don’t dismiss what you said, and even say it back to you in almost your own words, and it seems like they’re being reasonable, and something wrong still happens, you lose track of what you were going to say, or your "words get damaged," and you still find yourself tongue-tied, stupefied, or ultimately unable to argue with someone.
 
 Then, they might be a "cult leader."
 
@@ -359,13 +359,13 @@ Because the subtle signs are harder to detect and sometimes can’t be detected 
 * in general they’ve created a "closed universe" around themselves where only a very narrow range of things can happen, even if a small number of those things are cool, impressive, or in some way world-facing.
 * interacting with them will have a "hermetically sealed" quality, where they’ll have an immediate "cached" or "cued up" answer to every possible concern, objection, accusation, etc. You’ll know it’s cached because of the speed of the response as well as the ways it doesn’t quite address the issue raised but seems to talk past it or not consider it freshly.
 * interacting with them will have a "never quite reaches them" feel, in that, even if your position is restated by them, it will be a "frankencreation" in their own concepts or their own perspective and your actual position will be discarded or dismissed by them. You’ll know this by how their restatement seems to "do harm" to your position makes it less accessible to you.
-* acting like their "logical" arguments are complete, closed, timeless, eternnal, acontextual, true everywhere, final, and dominating. playing with definitions of words or philosophical ideas in order to win an argument. becoming extremely abstract or meta—needing to hairsplit premises as a way to win an argument. needing to win all arguments or to dismiss the other position is not even wrong or not worth engaging in.
+* acting like their "logical" arguments are complete, closed, timeless, eternal, acontextual, true everywhere, final, and dominating. playing with definitions of words or philosophical ideas in order to win an argument. becoming extremely abstract or meta—needing to hairsplit premises as a way to win an argument. needing to win all arguments or to dismiss the other position is not even wrong or not worth engaging in.
 * takes advantage of "good-faith, good-will to resolve disagreements to get to the bottom of things," takes advantage of "mutual" understanding as a way to get more airtime and sink hooks in, with no intention or even necessarily ability to understand or gain insight from your position, perspective, feelings, etc.
 * the person has created carefully structured or cultivated groups, organizations, etc. in an attempt to have people behave in a very specific way (because they really need people to interact in a very specific way or they need the world to work in a very specific way, and this is their starting point or safe haven)
 * in general any hint of rigidity in behavior or what can happen around them or black-and-white-ness or foreclosing or shutting down the behavior of others is at least a yellow flag. If they want a particular type of interaction that can be ok, but if it seems like they can’t handle something else even for a second or they’re white-knuckling or teeth-gritting through part of something until they can get the thing they want, that’s a yellow flag.
 * particular advocacy for the world being unsafe or bad: doom, apocalypse, collapse, etc. [That’s not to say such things might or might not be true, but claims of their truth are part of a lever to control other’s behavior.]
 * they speak of elements of human interaction like they're "tools" or "toolkits" [cf. "tool-ification"*]; they turn human relating into checklists, flowcharts, actions and responses. and, some people have the tools, or know how to use the tools, and some people don't.
-* they tell you about yourself, they make a "package" [cf. "packaging"] of it, they say "this is you, and this is how you work, and this is what you're experience is and what it means," in words/ideas/concepts that make you doubt the legitimacy/safety/goodness/poewr of your own ongoing experience and active self-care, and your interpretation of that experience and active self-care
+* they tell you about yourself, they make a "package" [cf. "packaging"] of it, they say "this is you, and this is how you work, and this is what your experience is and what it means," in words/ideas/concepts that make you doubt the legitimacy/safety/goodness/power of your own ongoing experience and active self-care, and your interpretation of that experience and active self-care
 * they claim the presence of unseen/unfelt forces/happenings/causes/effects, and you feel pressure to acquiesce to their claims or to their ontology, or that there's no "surface," space, time abundance, safety, something to question their claims, directly to them, or to other people
 * they vibe, imply, or even explicitly state any or all of: (a) "objective", (b) non-ideological, (c) "view from nowhere", (d) unremarkably (d1) sane, (d2) normal, (d3) natural, (d4) sensible, (d5) rational, (d6) reasonable, (d7) legitimate, (d8) authoritative, even (d9) saintly, (d10) with the mandate of heaven, and, this is in fact so unremarkable, that the faintest pause, whiff of an objection, marks one as ("of course!"; "goes without saying!") immature, dense, stupid, immoral, crazy, inconsistent, lesser, worthless, etc. ["big gaslight[ing] energy"] There is also an bit of a double bind or contradiction--what’s happening is all of unremarkable, reasonable, normative/normal, special, good, all at the same time and are even somehow conflated; but, all those things are sort of of different and sometimes incompatible kinds. And this can be disorienting and another vector by which a cult leader can cause a problem or confusion and then offer a seeming solution, to further possibly induce or entrench dependency.
 * [...]
@@ -384,11 +384,11 @@ Kramer, Joel, and Diana Alstad. The guru papers: Masks of authoritarian power. N
 
 # <span id="45"></span><a id="part-13-incomplete-list-of-relatively-succinct-conc" href="#part-13-incomplete-list-of-relatively-succinct-conc">part 13; incomplete list of relatively succinct concepts/definitions:</a>
 
-Of course there’s many ways to use the words below! The defintions given are partial, flawed, and idiosyncratic.
+Of course there’s many ways to use the words below! The definitions given are partial, flawed, and idiosyncratic.
 
 misleadingness -
 
-It can be helpful to remember that someone can be misleading or deceptive without lying. They might very carefully only say things that are true ("selective-truthing"). They might very carefully only say things that aren’t quite relevant. They might say things in response to questions that aren’t actually answers to the questions asked. They might give special, private meanings to words and phrases that they can sufficiently defend at a later time as being what they really meant. They might say ambiguous things that can mean both something and it’s opposite, depending on later events or later clarification.
+It can be helpful to remember that someone can be misleading or deceptive without lying. They might very carefully only say things that are true ("selective-truthing"). They might very carefully only say things that aren’t quite relevant. They might say things in response to questions that aren’t actually answers to the questions asked. They might give special, private meanings to words and phrases that they can sufficiently defend at a later time as being what they really meant. They might say ambiguous things that can mean both something and its opposite, depending on later events or later clarification.
 
 
 authoritarianism -
@@ -402,23 +402,23 @@ One possible way to dissolve the seeming need for a blanket ideology involving o
 
 coercion -
 
-a person causing another person to unresponsively lock in stable or escalating patterms of mind or behavior, usually in a way that has utility for the preson doing the causing.Iif a person is coerced, then that person will have resources bound up in executing, elaborating upon, or being prepared to execute the mechanical behavior. The person will be less creative, less generative, less able to flexibly use environmental opportunities to changes and grow, relative to the degree they have been or are being coerced. [I threw this definition together, and there are cleaner, more self-consistent ones out there.]
+a person causing another person to unresponsively lock in stable or escalating patterns of mind or behavior, usually in a way that has utility for the person doing the causing.If a person is coerced, then that person will have resources bound up in executing, elaborating upon, or being prepared to execute the mechanical behavior. The person will be less creative, less generative, less able to flexibly use environmental opportunities to changes and grow, relative to the degree they have been or are being coerced. [I threw this definition together, and there are cleaner, more self-consistent ones out there.]
 
-A related concept is the usual "learned helplessness," where a person has now has new "waiting steps" such that they’re dependent on occurences outside of themselves in order to move forward on various things.
+A related concept is the usual "learned helplessness," where a person has now has new "waiting steps" such that they’re dependent on occurrences outside of themselves in order to move forward on various things.
 
 This is one route that these sorts of things can be facilitated:
 
 1. Demonstration of inadequacy, demonstrate a person is inadequate on some (possibly narrow) dimension. Do this be leading a person to a surprising, possibly negative result, with the implication they weren’t enough, that they were in error.
 2. Demonstration of generality. Demonstrate to the person some degree of generalization, that this inadequacy more generally applies.
 3. Hope for overgeneralization. Hope the person generalizes their inadequacy as much as possible.
-4. Demonstation of non-self-bootstrapping. Ideally-perversely, repeat steps 1-3, starting with some narrow demonstration that the person can’t resolve (at least once aspect of the original inadequacy) and again ultimately hope that person overgeneralizes to "not being able to become able to help themselves," on as many wanted dimensions as possible.
+4. Demonstration of non-self-bootstrapping. Ideally-perversely, repeat steps 1-3, starting with some narrow demonstration that the person can’t resolve (at least once aspect of the original inadequacy) and again ultimately hope that person overgeneralizes to "not being able to become able to help themselves," on as many wanted dimensions as possible.
 
 
 idolatry -
 
 One might grant that goodness is objective, real, in some sense.
 
-But, one might claim a fixed, "exteriorized" defintion for that good thing. "Goodness is X." "Goodness is righ there." "Goodness is this." "Goodness is in this." "Goodness has object-ness or thing-ness."
+But, one might claim a fixed, "exteriorized" definition for that good thing. "Goodness is X." "Goodness is right there." "Goodness is this." "Goodness is in this." "Goodness has object-ness or thing-ness."
 
 A possible correction is to consider that irrespective of any objective dimensions of goodness, it still must be subjectively, fluidly found, by route of a personal, unfixed path. One could take this as provisional and explore, over time, whether it has validity, including even the concept of "goodness" itself and/or the various/many senses that that word might have, inclusive of related useful concepts/words/ideas, and so forth.
 
@@ -467,7 +467,7 @@ If a teacher is doing something weird, it’s usually the case that they have a 
 
 Good teachers can still have buried malevolence and sex stuff that even they aren’t aware of. Unburying and working through all of it will typically take someone thousands and thousands of hours, even if they have a practice that is doing very little initial layering.
 
-But, "asymptotic perfection" is something good teachers and any serious practioner should be aspiring to, in my opinion.
+But, "asymptotic perfection" is something good teachers and any serious practitioner should be aspiring to, in my opinion.
 
 Mistakes, blindspots, and fuckups should be expected, though. And if someone is doing something weird, that you’re vulnerable to, you might want to check back with them every few years instead of sticking with them and experiencing quite a bit of harm, before you realize it, that you ultimately have to undo to make further progress.
 
@@ -477,7 +477,7 @@ Mistakes, blindspots, and fuckups should be expected, though. And if someone is 
 
 Generally but not universally, de-layering, or at least not adding layering, is good. Layering is still good as a stopgap, when things are happening too surprisingly, too fast, or in some other unhandleable way, for a particular person.
 
-Remember, layering begets more layering, and, the more layering a person has, the harder it is for that person to make further valued changes to their mind/self/behavior/etc., all things being equal. De-layering creates more optionaity for change, and faster change, all things being equal.
+Remember, layering begets more layering, and, the more layering a person has, the harder it is for that person to make further valued changes to their mind/self/behavior/etc., all things being equal. De-layering creates more optionality for change, and faster change, all things being equal.
 
 If a person is short-term "forcing themselves into a shape" or "trying to be or act in a particular way," at the expense of long-term growth, then that is, more or less by definition, layering.
 
@@ -487,7 +487,7 @@ There is a failure mode to the above, which is you overtly or explicitly communi
 
 In subtle ways, you might be wishing (or "needing") that they would change their behavior, either in interaction with you or in other contexts, and that could subtly bleed through.
 
-You might not even be aware of that wishing or needing, but if it’s safe for them to tell you that they’re experiencing it, then that’s really good. If you are aware of it, then, sometimes, often, it’s better to call it out, to explicitly note the problematic things that you’re doing, to create mutual knowledge. Sometimes, after that mutual knowledge is estabilshed, then it’s better to just end that particular interaction.
+You might not even be aware of that wishing or needing, but if it’s safe for them to tell you that they’re experiencing it, then that’s really good. If you are aware of it, then, sometimes, often, it’s better to call it out, to explicitly note the problematic things that you’re doing, to create mutual knowledge. Sometimes, after that mutual knowledge is established, then it’s better to just end that particular interaction.
 
 Talking about "truth" and "goodness," as such, can sometimes feel like the implication that the person needs to "change now" or "be different now." Any model or ideal or goal or concept or principle, etc., can be used as a hammer, and might be, even if a person disendorses doing so to themselves.
 
@@ -501,7 +501,7 @@ The more you can obviate yourself in the other person acquiring value, then the 
 
 Low-stakes interactions are more likely to be creative, in that both people can work together to do something even better for each other, and everyone, than they could alone.
 
-There are of course issues of low resources (time, money, etc.), coordination costs, entrenched beliefs or preconceptions, excessive ill-will, preconceptions, etc., that it make it hard to have noncoervice, low-stakes, and creative interactions with another person. Sometimes, often, it can require tremendous preparation, over years and years, to arrange self and world to interact with other people noncoercively. But you can do your best, wherever you are on that journey, and it’s worth it.
+There are of course issues of low resources (time, money, etc.), coordination costs, entrenched beliefs or preconceptions, excessive ill-will, preconceptions, etc., that it make it hard to have noncoercive, low-stakes, and creative interactions with another person. Sometimes, often, it can require tremendous preparation, over years and years, to arrange self and world to interact with other people noncoercively. But you can do your best, wherever you are on that journey, and it’s worth it.
 
 One final pithy thing, if you’re looking for a quick-and-dirty way to try to know whether you’re being coercive versus, say ethically persuading, is you can ask, whether, functionally, you are *influencing* a person or *informing* them. Of course, seeming informing can actually be influencing, and vice versa. But I have found it helpful to check whether I’m influencing (bad, in this usage) or merely information (good, in this usage). If you *need* a person to respond in a particular way then there’s a real, stringent sense in which you cannot ethically interact with them, at least along that dimension, and more work is required on your part. If you have optionality, power, freedom with respect to X (or they do, or you both do) then the interaction becomes ethical with respect to X. Sometimes this can happen upstream or obliquely. For example, if both people have lots of money or other resources, then there’s less of a surface area, very generally, for either person to "coercively need" each other.
 
@@ -509,7 +509,7 @@ Of course, it’s nice to be needed, or is it? It’s maybe safer to be needed, 
 
 Other people’s intelligence, skill, compassion, and love keep us safe, not them being forced into a narrow range of behaviors around you. Of course, people can locally disagree about what’s safe and good, and people can not realize how they’re being harmful, and people can be manufacturing victimhood or engaging in net-destructive self-healing strategies, and so on. So, ideally, as many people as possible are collaboratively and synergistically engaging in effective self-transformative practice and resource acquisition and distribution, etc.
 
-In any case, if someone doesn’t need to layer in your presense, then they can grow in your presence. And, if this is mutual, then you can grow together.
+In any case, if someone doesn’t need to layer in your presence, then they can grow in your presence. And, if this is mutual, then you can grow together.
 
 [<a href="#47h">Go up to this section's line in the Appendix Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
 
@@ -518,7 +518,7 @@ In any case, if someone doesn’t need to layer in your presense, then they can 
 
 It’s best to consider the powers, the siddhis, the effects as not cool. They can become a thing in communities of practice. And they can become an ugly, escalatory, ruinous thing between practitioners. One or both people can do disendorsed, yet still hate-filled, tremendous harm to the other or to people caught in the crossfire.
 
-(This is a bit of an overgeneralization, but: People uncontrollably (or deliberately) reach for the powers when they have social skill deficits, or they’re very afraid, or deep-down they’re resigned and feel helpless and hopeless. Otherwise, they would have already backchained to something collaborative and onstructive, both non-verbally smooth/friendly and explicitly clear, and they likely wouldn’t have found themselves in the triggering situation in the first place.)
+(This is a bit of an overgeneralization, but: People uncontrollably (or deliberately) reach for the powers when they have social skill deficits, or they’re very afraid, or deep-down they’re resigned and feel helpless and hopeless. Otherwise, they would have already backchained to something collaborative and constructive, both non-verbally smooth/friendly and explicitly clear, and they likely wouldn’t have found themselves in the triggering situation in the first place.)
 
 If something especially subtly weird is going on, there is minimal to be gained from toughing it out, being seen as strong, by self or others.
 
@@ -546,7 +546,7 @@ Sometimes, not all of the time, you can just walk away from shit like this.
 
 All that said, sometimes communities become infected, and then one must engage with all this stuff in order to protect the community from the worst of what’s described above (harm to individuals or community dissolution). A community can need boundaries and sometimes "sterilization" or "clean room" approaches. That is, some communities may need skilled shamans*, some of the time.
 
-But if a community hasn’t been "de-layered, de-compensated, cracked open" and there currently aren’t any "dark wizards" in or on the edges of the community, then it’s probably best to leave things well alone. Group practices** that can influence the boundaries between people should be used very sparingly and carefully. They are not games and even sporadic experimentation can have consequences. See the Many Protocol in this document. The Many Protocol should possibly only be explored when there is at least one highly-skilled practioner in the group (thousands of hours of effective practice).
+But if a community hasn’t been "de-layered, de-compensated, cracked open" and there currently aren’t any "dark wizards" in or on the edges of the community, then it’s probably best to leave things well alone. Group practices** that can influence the boundaries between people should be used very sparingly and carefully. They are not games and even sporadic experimentation can have consequences. See the Many Protocol in this document. The Many Protocol should possibly only be explored when there is at least one highly-skilled practitioner in the group (thousands of hours of effective practice).
 
 \*Stephan, V. Singing to the plants: A guide to mestizo shamanism in the upper Amazon. UNM Press, 2010.
 
@@ -556,7 +556,7 @@ But if a community hasn’t been "de-layered, de-compensated, cracked open" and 
 
 # <span id="50"></span><a id="part-18-depth-of-horror" href="#part-18-depth-of-horror">part 18; depth of horror:</a>
 
-Horrible things have happened to individuals, often in childhood. Violent abuse, sexual abuse, neglect, extreme coercion. There is religious terror around hells, devils, demons. Terrible things happen to parents and grandparents, too, and that will affect the kids. There is also medical and death horror, we see relatives suffer and die in front of us or we walk in on dead bodies. Even if onself or relatives ultimately survive it can still be very tulmultuous. And there is cultural horror—slavery, extreme racism and bigotry, colonization, imperialism, genocides, holocausts, world wars, ancient curses, ancient gods, etc. All of this is rattling around in people’s minds and between minds, brought forwards through the centuries and decades. The skilled meditator will systematically work through all of this and their own stuff, over time. But there’s a lot and it takes a long time. In the meantime, one is exposed to it, in the water, as it were. And if something gets decompensated, cracked open in a group environment, then it can cause problems for multiple people.
+Horrible things have happened to individuals, often in childhood. Violent abuse, sexual abuse, neglect, extreme coercion. There is religious terror around hells, devils, demons. Terrible things happen to parents and grandparents, too, and that will affect the kids. There is also medical and death horror, we see relatives suffer and die in front of us or we walk in on dead bodies. Even if oneself or relatives ultimately survive it can still be very tumultuous. And there is cultural horror—slavery, extreme racism and bigotry, colonization, imperialism, genocides, holocausts, world wars, ancient curses, ancient gods, etc. All of this is rattling around in people’s minds and between minds, brought forwards through the centuries and decades. The skilled meditator will systematically work through all of this and their own stuff, over time. But there’s a lot and it takes a long time. In the meantime, one is exposed to it, in the water, as it were. And if something gets decompensated, cracked open in a group environment, then it can cause problems for multiple people.
 
 [<a href="#50h">Go up to this section's line in the Appendix Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
 
@@ -578,7 +578,7 @@ Sometimes this kind of power-seeking-antiwisdom masquerades as *wisdom*. When th
 
 (Note, *wisdom* might *sometimes* say things like "bravely accepting power", too. So it can be hard to tell when *antiwisdom* is at play, just from surface words, alone.)
 
-Besides power-seekig-antiwisdom, there is non-power-seeking-antiwisdom. Antiwisdom that is *not* seeking power can be irrationally hypersensitive to antiwisdom that *is* seeking power, especially when that power-seeking-antiwisdom is doing so by masquerading as wisdom, as above.
+Besides power-seeking-antiwisdom, there is non-power-seeking-antiwisdom. Antiwisdom that is *not* seeking power can be irrationally hypersensitive to antiwisdom that *is* seeking power, especially when that power-seeking-antiwisdom is doing so by masquerading as wisdom, as above.
 
 I say irrational for two reasons; one because the reaction to power-seeking-antiwisdom isn’t always targeted or constructive; any reaction to power-seeking-wisdom might be disproportionate, accidental, scorched-earth, disendorsed or accidentally involve collateral harm, or not involve compassion or routes to rehabilitation or redemption for that power-seeking-antiwisdom. (Some of this can be understandable, sometimes! A reaction that is targeted and measured and compassionate and constructive is a high bar—it involves wisdom!)
 
@@ -618,7 +618,7 @@ Remember all the above is just a theory of convenience, a story. Find your own t
 
 I am workshopping an idea of “superdeception” and "superdeceivers." It's not a great name; it's a little cringy. I might pick a different name later.
 
-A superdeceiver might make use of any or all of pretense, lying (including lies of comission and lights of omission), deception, misleadingness, misdirection, equivocation, prevarication, reframing, paltering [1], and bullshit [2]. Some of the previous are of course vague or overlapping, while some are pretty specific. And some of these can be used for neutral or even constructive purposes, and inadvertent use of some them doesn't necessarily mean someone is causing harm or is a "bad person."
+A superdeceiver might make use of any or all of pretense, lying (including lies of commission and lights of omission), deception, misleadingness, misdirection, equivocation, prevarication, reframing, paltering [1], and bullshit [2]. Some of the previous are of course vague or overlapping, while some are pretty specific. And some of these can be used for neutral or even constructive purposes, and inadvertent use of some them doesn't necessarily mean someone is causing harm or is a "bad person."
 
 * [1] https://en.wikipedia.org/wiki/Paltering [Last accessed: 2021-12-09]
 * [2] (as in, without regard to its truthfulness or falsity; Frankfurt, Harry G. On bullshit. Princeton University Press, 2009.; https://en.wikipedia.org/wiki/On_Bullshit [Last accessed: 2021-12-09]
@@ -631,20 +631,20 @@ In any case, I think a superdeceiver is especially someone who has the following
 
 A superdeceiver comes in two main types, though any superdeceiver can be a mix of both, and there is a necessary relationship between the two. These types are "unknowing, natural" and "knowing, synthetic, reflective":
 
-* The **unknowing, natural** superdeceiver might experience themselves as charming, persuasive, charismatic. They are "naturally" chameleonlike, changeable, smooth. They are more likely to "really deep down believe" the things that they're saying and to "really deep down feel" the things they seem to be experiencing--for both, at least in the moment that they're saying them or feeling them. They are relatively unaware of their other parts or states, or their current one, "as such,"" or of their contextual "activation" and "deactivation." They are relatively unaware of thought, believed, or spoken contradictions, hypocrisy, apparent self-deception. And/&#8203;or, these are ignored or rationalized away, from their current vantage point or state. Further, if other's press the issue, they may intensify misdirection, with lying, paltering, or belligerence or tacit threat. They are perhaps fractionally relatively more likely to experience paranoia or have a persecution complex, to have the experience of being a victim or being treated harshly or unfairly, while they're self-believed to be "well-intentioned," "just doing their best," "having perhaps taken regrettable and unintentional but not-too-bad harmful actions." (Regarding the experience of unfair persecution, this is especially when the weight of their caused harms eventually incites others to publicize perceived harm or to pursue remedies and reparations). (This can be exacerbated because people who've been harmed may focus on relatively more legible harms, or desperately or inadvertently round off harm to something more legible, in a way that isn't quite accurate, because of the ambiguous, vague, or nebulous nature of how they've been harmed, at least as they experienced it. So a superdeceiver might rightly point out that they never committed some specific harm, intentionally or unintentionally; but, first-pass, it's equally likely that the superdeceiver is, in their own mind, reframing, reconceiving, ignoring details, forgetting, or simply deceiving themselves about what actually happened, with possibly no awareness that this is happening.)
+* The **unknowing, natural** superdeceiver might experience themselves as charming, persuasive, charismatic. They are "naturally" chameleonlike, changeable, smooth. They are more likely to "really deep down believe" the things that they're saying and to "really deep down feel" the things they seem to be experiencing--for both, at least in the moment that they're saying them or feeling them. They are relatively unaware of their other parts or states, or their current one, "as such,"" or of their contextual "activation" and "deactivation." They are relatively unaware of thought, believed, or spoken contradictions, hypocrisy, apparent self-deception. And/&#8203;or, these are ignored or rationalized away, from their current vantage point or state. Further, if others press the issue, they may intensify misdirection, with lying, paltering, or belligerence or tacit threat. They are perhaps fractionally relatively more likely to experience paranoia or have a persecution complex, to have the experience of being a victim or being treated harshly or unfairly, while they're self-believed to be "well-intentioned," "just doing their best," "having perhaps taken regrettable and unintentional but not-too-bad harmful actions." (Regarding the experience of unfair persecution, this is especially when the weight of their caused harms eventually incites others to publicize perceived harm or to pursue remedies and reparations). (This can be exacerbated because people who've been harmed may focus on relatively more legible harms, or desperately or inadvertently round off harm to something more legible, in a way that isn't quite accurate, because of the ambiguous, vague, or nebulous nature of how they've been harmed, at least as they experienced it. So a superdeceiver might rightly point out that they never committed some specific harm, intentionally or unintentionally; but, first-pass, it's equally likely that the superdeceiver is, in their own mind, reframing, reconceiving, ignoring details, forgetting, or simply deceiving themselves about what actually happened, with possibly no awareness that this is happening.)
 
 
 * The **knowing, synthetic, reflective** superdeceiver sets aside deliberate time to reflect on and plan how to persuade and influence. They are perhaps fractionally more likely to be malicious, vindictive, malevolent, vengeful, hateful. They might self-style themselves as a planner, a strategist, and might even idolize fictional supervillains (but ironically or only partially, of course). Contradictions and hypocrisy are relatively more likely to be somewhat reflected upon and tolerated, though outwardly denied and minimized, for their utility in getting out of situations where they're accused of harm or for the purposes of securing trust. They'll both partially, sometimes kind of know, and kind of not know, that they're doing what they're doing, in different contexts, relative to contexts in which they're "being a different part" or "in a different mode."
 
-* Importantly, a superdeceiver may have a **mixture of multiple unknowing parts**, showing different sides in diffrent contexts, with perhaps at least one **knowing part**. Importantly, if there is at least one knowing part, then perhaps by definition, there **"must"** be at least one unknowing part, spontaneously or reflectively deployed, for damage control and influence.
+* Importantly, a superdeceiver may have a **mixture of multiple unknowing parts**, showing different sides in different contexts, with perhaps at least one **knowing part**. Importantly, if there is at least one knowing part, then perhaps by definition, there **"must"** be at least one unknowing part, spontaneously or reflectively deployed, for damage control and influence.
 
 Most people are just not prepared to encounter superdeceivers, to encounter traits (a), (b), or (a)+(b), in the wild. And, when it happens, perhaps one or two things will happen:
 
-(1a) A person will be influenced by a superdeceiver in a way that's up to extremely "reality distorting" or "[experience of] reality damaging." Someone might be quick to point out that people experience "reality" in different ways or that their can be multiple conceptual schemas or lens/&#8203;frames to interpret the world. What a superdeceiver is doing is distinct from merely offering different lenses in that those lenses will usually be "shaped" so that they don't admit anomalies or edge cases into those lenses, and those lenses will contain some fractional or large percentage of outright fabrication. And then this is doubled-down upon, when questioned, or questioning is headed-off. So the cumulative effect is a kalleidescope of distortion and self-distrust on the part of the person being influenced, which might cause suffering and take a long time to untangle.
+(1a) A person will be influenced by a superdeceiver in a way that's up to extremely "reality distorting" or "[experience of] reality damaging." Someone might be quick to point out that people experience "reality" in different ways or that there can be multiple conceptual schemas or lens/&#8203;frames to interpret the world. What a superdeceiver is doing is distinct from merely offering different lenses in that those lenses will usually be "shaped" so that they don't admit anomalies or edge cases into those lenses, and those lenses will contain some fractional or large percentage of outright fabrication. And then this is doubled-down upon, when questioned, or questioning is headed-off. So the cumulative effect is a kaleidoscope of distortion and self-distrust on the part of the person being influenced, which might cause suffering and take a long time to untangle.
 
 (1b) Additionally, there may be a mismatch between what a superdeceiver is saying and what they're doing or vibing, including a mixture of requests, bid, warnings, invitations, refusals, and so on. And this can be confusing, crazy-making, or jamming, or can elicit compliance or curbing that can last for a long time into the future.
 
-(2) A person might also be very hurt on the meta-level. Some people don't have any expectation of such a level of reflective or unreflective deception, so it can be shockign and destabilizing when it they finally realize it's happening (which can take a very long time to come to terms with), and while it's happening, and during the period of coming to terms, there can be a lot of subtle or overt suffering, in the tacit and perhaps eventually explicit sensemaking. Even when a person believes or is aware of ("bad-faith") adversariality or competition in the world, or even malevolence or hatefulness, or callousness, inhumaneness, or disregard, that can sometimes be only abstract, and a concrete encounter can be just as destabilizing as in the naive case, and potentially more so because they believed themselves inoculated against being susceptible, or more resilient to harm than they happened to be, or it simply "wasn't the way they thought it was going to be," in the concrete particulars. It might take a while for it to be recognized as an instance of what it was. This can be existentially, metaphysically, morally destabilizing in the "human nature", "personhood", and "how the world works" senses.
+(2) A person might also be very hurt on the meta-level. Some people don't have any expectation of such a level of reflective or unreflective deception, so it can be shocking and destabilizing when it they finally realize it's happening (which can take a very long time to come to terms with), and while it's happening, and during the period of coming to terms, there can be a lot of subtle or overt suffering, in the tacit and perhaps eventually explicit sensemaking. Even when a person believes or is aware of ("bad-faith") adversariality or competition in the world, or even malevolence or hatefulness, or callousness, inhumaneness, or disregard, that can sometimes be only abstract, and a concrete encounter can be just as destabilizing as in the naive case, and potentially more so because they believed themselves inoculated against being susceptible, or more resilient to harm than they happened to be, or it simply "wasn't the way they thought it was going to be," in the concrete particulars. It might take a while for it to be recognized as an instance of what it was. This can be existentially, metaphysically, morally destabilizing in the "human nature", "personhood", and "how the world works" senses.
 
 (3) Finally, beyond emotional harms (and, maybe less frequently, physical harm), there is possible financial impact or other resource impact, a sudden or creeping betrayal or unfairness/&#8203;"unfairness" or dashed expectation, that produces a highly asymmetric or even opposite-sign payoff for the superdeceiver, or at least an absence of consequences (at least for a time, or ongoingly), at the expense of the person being deceived or misled.
 
@@ -656,7 +656,7 @@ If someone checks off a lot of trust boxes or gives of a lot of seemingly costly
 
 Additionally, if a person seems particularly smooth or charismatic, this can be a yellow flag, as well. Sometimes the "seamlessness" of the smoothness or their complete lack of vulnerability (maybe only realized in retrospect) is a tell. But smoothness seamlessly combined with vulnerability can also be a tell, perhaps in the seamlessness.
 
-All in all, their are no perfectly reliable patterns. One might suggest watching the pattern of a person's behavior, over time, as eventually a pattern of leakage, tells, or anomalies will eventually start to surface. But this can also be dangerous because sometimes being close enough to eventually observe such a pattern can also cause cumulative harm to the observer, during that time. There will be something attractive about the superdeceiver, real or apparent value, so it can be a hard call, sometimes, as to whether to approach or avoid, and how much. If the individual creates time pressure (to commit or go away) or there are subtle or overt behavioral requirements for being in their presence or to get things from them, either enforced by them or a group, tacitly or overtly, then that can be a yellow or potential red flag.
+All in all, there are no perfectly reliable patterns. One might suggest watching the pattern of a person's behavior, over time, as eventually a pattern of leakage, tells, or anomalies will eventually start to surface. But this can also be dangerous because sometimes being close enough to eventually observe such a pattern can also cause cumulative harm to the observer, during that time. There will be something attractive about the superdeceiver, real or apparent value, so it can be a hard call, sometimes, as to whether to approach or avoid, and how much. If the individual creates time pressure (to commit or go away) or there are subtle or overt behavioral requirements for being in their presence or to get things from them, either enforced by them or a group, tacitly or overtly, then that can be a yellow or potential red flag.
 
 
 **The "Superethicist"**
@@ -666,7 +666,7 @@ In addition to a superdeceiver, one could also talk about a **"superethicist"**,
 
 The synthetic superethicist will have a preoccupation with ethics, morals, consent, and they might police the behavior or those around them. The synthetic aspect sort of also means semi-"explicit" or semi-"articulated", so a lot of this will be in words and discrete actions. And this actually has a similar effect to offered lenses/&#8203;frames of a superdeceiver--anomalies might be hard to account for, important details might get ignored. There might be a mismatch between saying, doing, and vibing, with, say, some destructive obliviousness and/&#8203;or self-serving-ness, somewhere. So even a well-intentioned superethicist might have a destabilizing effect on other people.
 
-And, so a synethetic superethicist is almost synonymous with a **flawed superethicist**.
+And, so a synthetic superethicist is almost synonymous with a **flawed superethicist**.
 
 The other type, the **"natural"** type, is a bit closer to "just human-ing", "just being human with other people" but since most people have hangups and blindspots, even someone who's extraordinarily non-self-abnegatingly compassionate, self-aware, other-aware, will of course likely have blindspots and limitations. That is, they'll have some "fragmentation", some lack of integrity, something, at least in some contexts or under some pressures, and that's ok.
 
@@ -713,8 +713,8 @@ What might we do together that’s better than what we’ll do apart?
 
 # <span id="54"></span><a id="the-creativity-of-evil-plus-sequence-commentary" href="#the-creativity-of-evil-plus-sequence-commentary">the creativity of evil (plus sequence commentary):</a>
 
-* Unfortunate sequences of events produce ignorance, inability, fear, and (perceived or actual) resource contsraints.
-* Ignorance, inability, fear and (perceived or actual) resource contsraints produce myopic, selfish desperation (that can skillfully hide for a long time from itself and from others).
+* Unfortunate sequences of events produce ignorance, inability, fear, and (perceived or actual) resource constraints.
+* Ignorance, inability, fear and (perceived or actual) resource constraints produce myopic, selfish desperation (that can skillfully hide for a long time from itself and from others).
 * Myopic, selfish desperation can be extremely generative and can produce tremendous value. \[ https://x.com/aella_girl/status/1738124133937115418 ]
 * That value production usually comes with spreading, lasting collateral harm (e.g. overt or covert authoritarianism, self-coercion, etc.).
 * And, that (sometimes tremendous) value produced will have poisonous, toxic components woven deeply into it, usually to the very core, that in some way hurts everything it touches, even as it also can do good things.

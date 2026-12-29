@@ -4,7 +4,7 @@ Below are group scenarios or personal thought experiments. Even ones that seem m
 
 Note: I have literally never participated in a LARP or even a TTRPG. I used to play MTG and online MUDs, though, for what it's worth. At the time of this writing, I haven't tried these yet, so I don't have a good sense of who or when things below might be useful or what the psychological risk-reward-cost ratios are like. The "Pocket Guide to American Freeform" (see below) and many, many other resources may have suggestions for safety and other decision criteria. Maybe especially read a discussion of the idea of "bleed," and possibly lots of other things!
 
-The general use case for these is that death is generally "tucked away" in modern society, until a friend, family member, or yourself gets really sick or suffers other misfortune. It sort of feels like this is to the point where it's difficult to set up external and internal contexts where one can explore all your current "stuff" around death. The scenarios below are intended to make that easier. Additionally, meditators are maybe more likely to run into "death stuff" sooner, metaphysically, existentially, and so on. Maybe that's why they started meditating in the first place, whether they knew it or not. And given modern society's sometimes-relation to death (ignore it; squish it into a corner) that can be alienating, from pop culture or local culture, whether you're secular or quasi-religioius, or religious. So the material below is perhaps potentially facilitative for elements of "cosmological synch," belonging, etc.
+The general use case for these is that death is generally "tucked away" in modern society, until a friend, family member, or yourself gets really sick or suffers other misfortune. It sort of feels like this is to the point where it's difficult to set up external and internal contexts where one can explore all your current "stuff" around death. The scenarios below are intended to make that easier. Additionally, meditators are maybe more likely to run into "death stuff" sooner, metaphysically, existentially, and so on. Maybe that's why they started meditating in the first place, whether they knew it or not. And given modern society's sometimes-relation to death (ignore it; squish it into a corner) that can be alienating, from pop culture or local culture, whether you're secular or quasi-religious, or religious. So the material below is perhaps potentially facilitative for elements of "cosmological synch," belonging, etc.
 
 Again, even ones that seem metaphysically naive, unlikely, or impossible to you will likely have value to explore.
 
@@ -30,7 +30,7 @@ Types of death:
 1. "brief certain prelude" --- when your number comes up, as it were, start a timer for, say, 30 seconds or one minute, etc.. When the timer runs out, you're dead.
 1. "long uncertain prelude" --- when your number comes up, as it were, start a timer for, say, ten minutes. Roll a d20 every minute. For the first five minutes, you only die if you roll <6. At minute six, <7, and so on, until at, say, minute ten, you have a 50-50 chance of dying on each roll.
 1. "brief uncertain prelude" --- at minute 2, start flipping a coin every 20 seconds, if it comes up tails you're dead.
-1. "immanent death" --- start flipping a coin, if it comes up tails you're dead.
+1. "imminent death" --- start flipping a coin, if it comes up tails you're dead.
 1. "insta-death" --- you're dead immediately
 
 (With the exception of insta-death, you can carry on conversations and do whatever during all this. The dice rolls being distracting is a feature, not a bug, etc. One might have a game master or another player do the rolls for you, though, depending on what you all decide.)
@@ -60,7 +60,7 @@ Further options:
 
 Further options:
 
-Instead of getting away with it mostly scott free, their health has been really compromised. Everything's different from here on out; could be years, and statistically it will (or won't be), but nobody's sure, yet.
+Instead of getting away with it mostly scot free, their health has been really compromised. Everything's different from here on out; could be years, and statistically it will (or won't be), but nobody's sure, yet.
 
 
 ### death bed

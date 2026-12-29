@@ -218,7 +218,7 @@ Messy list of mostly very academic references I found helpful (directly or indir
 * Christensen, Francis. In Defense of the Absolute. College English , Apr., 1950, Vol. 11, No. 7 (Apr., 1950), pp. 401-403.
 * Pixton, W. H. (1990). On refining the free modifier. Rhetoric Society Quarterly, 20(2), 119–129.
 * Christensen, Francis. "The problem of defining a mature style." English Journal 57.4 (1968): 572-579.
-* non-finite adnomial adjuncts, adadjectival, adadverbial, recursive adjuncts, absolute phrases, appositive phrases versus arguments, complements, predicates
+* non-finite adnominal adjuncts, adadjectival, adadverbial, recursive adjuncts, absolute phrases, appositive phrases versus arguments, complements, predicates
 * Huddleston, Rodney, Geoffrey K. Pullum, and Brett Reynolds. "Chapter 8: Adjuncts: modifiers and supplements" A student's introduction to English grammar. Cambridge University Press, 2021.
 	* manner and means, act-related, locational, temporal, degree, cause and result, concessive, conditional, domain, modal, evaluative, speech act-related, connective adjuncts
 
@@ -445,7 +445,7 @@ Flow” On Writing Fiction: Rethinking conventional wisdom about the craft. Peng
 	* Lund, Gunnar. Pluractionality in progress. Harvard University, 2021.
 	* Hendersen, R. "Pluractionality and distributivity." Handbook of North American Languages (2019).
 	* Chierchia, Gennaro. "Kinds, properties and atelicity." Semantics and Linguistic Theory. 2023.
-		* "durative modifers"
+		* "durative modifiers"
 	* King, Harold V. "Punctual versus durative as covert categories 1." Language Learning 19.3‐4 (1969): 185-190.
 	* https://www.reddit.com/r/RPGdesign/comments/k1rrzu/the_d8_system_poisson_dice/ [Last accessed: 2024-11-08]
 	* https://antipodes.substack.com/p/the-d8-role-playing-system [Last accessed: 2024-11-08]
@@ -1351,7 +1351,7 @@ Cleft Sentence: Emphasizing Dog's Happiness
 	⁃	https://www.rickmor.x10.mx/lexical_semantics.html#S2_7
 	⁃	https://blog.oup.com/2019/06/what-is-middle-voice/
 	⁃	https://literalminded.wordpress.com/2013/03/04/anti-passive-its-like-a-passive-for-ergative-languages/
-	⁃	relationship between sentence fragments, pronouns, voice, and information structure/packaging, and [non-constrastive?] FOCUS
+	⁃	relationship between sentence fragments, pronouns, voice, and information structure/packaging, and [non-contrastive?] FOCUS
 	⁃	https://en.wikipedia.org/wiki/Impersonal_passive_voice
 	⁃	((( https://literalminded.wordpress.com/category/syntax/passive-voice/double-passives/ )))
 *	antipassive and telicity
