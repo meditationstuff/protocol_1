@@ -44,7 +44,7 @@ The hallway (or was it a corridor) was dark or it was dreary or it was luminesce
 
 Productive ambiguous and multiple plausible interpretations or…
 
-the reversible; the uncommitted, the not-overcomitted, the "well, maybe"
+the reversible; the uncommitted, the not-overcommitted, the "well, maybe"
 
 Perhaps there, or elsewhere, or nowhere \[there] was or wasn’t a maybe-it or maybe-"its" or no one or nothing at all. 
 

@@ -523,7 +523,7 @@ Concretely imagine how you’d spend a “normal ideal day.”
 
 Explore the objects and experiences of current and remembered
 
-(a) thirst, craving, impulse, urge, appetite, motivation, “intrinsic motivation,” self-nudge, love, limerance, meaningfulness, hope, desire, longing, liking, loving, wishing, dreaming, lusting, wanting, desiring, needing, and
+(a) thirst, craving, impulse, urge, appetite, motivation, “intrinsic motivation,” self-nudge, love, limerence, meaningfulness, hope, desire, longing, liking, loving, wishing, dreaming, lusting, wanting, desiring, needing, and
 
 (b) that which is beautiful, wonderful, extraordinary, awe-inspiring, delicious, delectable, awesome, staggering, disarming, heavenly, divine, glorious, completing, be-all-end-all, the-whole-point, only-thing-that-matters, true-reason(s)-to-do-anything, elegant, sublime, hot, sexy, devastating-in-a-good-way, perfect, destined/fated/inevitable-in-a-good-way, satisfying, warming, fulfilling, relieving, engaging, likable, and
 
@@ -877,7 +877,7 @@ Thus. Change what you’re going to do, if you can (at this time). You might see
 
 [<a href="#106auxiliary_names">Click to go back to the corresponding entry in the "auxiliary names" appendix</a>]
 
-# <span id="107auxiliary"></span><a id="figure-or-dont" href="#figure-or-dont">figure or dont:</a>
+# <span id="107auxiliary"></span><a id="figure-or-dont" href="#figure-or-dont">figure or don't:</a>
 
 Work on figuring something out. Or, do something besides, do you anything besides, figuring something out
 
@@ -1769,7 +1769,7 @@ Ask, could you do that? How would you do that? How would you solve that?
 
 [<a href="#217auxiliary_names">Click to go back to the corresponding entry in the "auxiliary names" appendix</a>]
 
-# <span id="218auxiliary"></span><a id="its-job-it-s-goal" href="#its-job-it-s-goal">its job, it’s goal:</a>
+# <span id="218auxiliary"></span><a id="its-job-it-s-goal" href="#its-job-it-s-goal">its job, its goal:</a>
 
 Ask something in you, that might not be you, what its job is, its goal, its purpose. Ask what it needs. Ask what’s good about it being there? Explore its felt goodness and badness.
 
@@ -3649,7 +3649,7 @@ Explore how to make it safe to feel (extreme, white hot, perseverative, repetiti
 
 comment:
 
-People do things completely outside our expectations, sometimes outside our expectations of anyone, anywhere doing such a thing or being such a way. A natural response is potentially the emotions above. They might be more extreme or last longer and more repetatively than you thought possible or good. But allowing those emotions, when there’s enough wisdom/slack/space in the system, when it’s safe to allow those emotions, facilitates processing, model building, wisdom. On the other side of those emotions is wisdom--sometimes it’s forgiveness, sometimes it’s forbearance, sometimes it’s surgical competence, sometimes it’s love, and many other things. Can’t predict the specific shape of wisdom (I think; though it can be healthy/smart/good to try). (edited) 
+People do things completely outside our expectations, sometimes outside our expectations of anyone, anywhere doing such a thing or being such a way. A natural response is potentially the emotions above. They might be more extreme or last longer and more repetitively than you thought possible or good. But allowing those emotions, when there’s enough wisdom/slack/space in the system, when it’s safe to allow those emotions, facilitates processing, model building, wisdom. On the other side of those emotions is wisdom--sometimes it’s forgiveness, sometimes it’s forbearance, sometimes it’s surgical competence, sometimes it’s love, and many other things. Can’t predict the specific shape of wisdom (I think; though it can be healthy/smart/good to try). (edited) 
 
 
 
@@ -3997,7 +3997,7 @@ embrace precisely current but not necessarily future limitations, inabilities
 
 # <span id="484auxiliary"></span><a id="in-this-moment-inabilities" href="#in-this-moment-inabilities">in-this-moment inabilities:</a>
 
-Enjoy your in-this-moment inabilties.
+Enjoy your in-this-moment inabilities.
 
 
 
@@ -6420,7 +6420,7 @@ Allow the "external world" to become salient, e.g. sounds, or a particular sight
 
 # <span id="770auxiliary"></span><a id="-take-a-snapshot" href="#-take-a-snapshot">"take a snapshot":</a>
 
-Take a snapshot of an experience that's too fast, too transient, to explore direclty and then examine the snapshot.
+Take a snapshot of an experience that's too fast, too transient, to explore directly and then examine the snapshot.
 
 comment:
 
@@ -6436,7 +6436,7 @@ Explore things with "secondary attention," too.
 
 comment:
 
-Be careful not to inappropriately reify primary and secondary attention, awareness, etc.. Secondary attention can be analogous to peripheral vision. If one stably foviates on an object one can stably track things in peripheral vision. Similarly, if one somewhat stably maintains primary attention on something (or looks "through" a primary object, as per e.g. Culadasa, one can explore and track things in secondary attention (Culdasa's "awareness").
+Be careful not to inappropriately reify primary and secondary attention, awareness, etc.. Secondary attention can be analogous to peripheral vision. If one stably foveates on an object one can stably track things in peripheral vision. Similarly, if one somewhat stably maintains primary attention on something (or looks "through" a primary object, as per e.g. Culadasa, one can explore and track things in secondary attention (Culdasa's "awareness").
 
 
 
@@ -6622,13 +6622,13 @@ Bring breath, body, sounds, etc., to you, maybe so much so that sounds temporari
 
 # <span id="792auxiliary"></span><a id="interest-boredom-curiousity" href="#interest-boredom-curiousity">interest, boredom, curiousity:</a>
 
-Take interest, boredom, and curiousity seriously.
+Take interest, boredom, and curiosity seriously.
 
 
 
 [<a href="#792auxiliary_names">Click to go back to the corresponding entry in the "auxiliary names" appendix</a>]
 
-# <span id="793auxiliary"></span><a id="see-what-your-mind-is-arleady-doing" href="#see-what-your-mind-is-arleady-doing">see what your mind is arleady doing:</a>
+# <span id="793auxiliary"></span><a id="see-what-your-mind-is-arleady-doing" href="#see-what-your-mind-is-arleady-doing">see what your mind is already doing:</a>
 
 Explore, watch, feel into what your mind is already doing, before adding/doing new things.
 
@@ -6879,7 +6879,7 @@ Thus.
 
 # <span id="823auxiliary"></span><a id="empty-justifications" href="#empty-justifications">empty justifications:</a>
 
-Check to see whether the things you’re saying to yourself are empty justifications, and whether there’s something deeper and truer underneaeth.
+Check to see whether the things you’re saying to yourself are empty justifications, and whether there’s something deeper and truer underneath.
 
 
 
@@ -6899,7 +6899,7 @@ Let your body solve the parameter/combinatorial explosion; calculate with the bo
 
 comment:
 
-...like water knowing the shape of a container as it’s poured in, or a thermose knowing whether to keep something hot or cold.
+...like water knowing the shape of a container as it’s poured in, or a thermos knowing whether to keep something hot or cold.
 
 
 
@@ -7503,7 +7503,7 @@ What would you have done (then and then and then, all those different times and 
 
 Allow your attention/&#8203;"attention" to be (fully) captured sometimes by light, phosphenes, moving or flashing blobs behind your closed eyes.
 
-comment: This is in the neighbhorhood of the "be moved" preliminary/&#8203;auxiliary practice (and many/&#8203;several others).
+comment: This is in the neighborhood of the "be moved" preliminary/&#8203;auxiliary practice (and many/&#8203;several others).
 
 [<a href="#895auxiliary_names">Click to go back to the corresponding entry in the "auxiliary names" appendix</a>]
 
@@ -7558,7 +7558,7 @@ Visibly and audibly act out, demonstrate, model the thing you need or would need
 
 # <span id="902auxiliary"></span><a id="where" href="#where">where:</a>
 
-Ask, where? Where is it? Where is this? Where am I experiencing this? Wheere in awareness is this? Where is my attention? Where would my attention be if I could attend to or be aware of this? Where can I find this? Where is this been all along?
+Ask, where? Where is it? Where is this? Where am I experiencing this? Where in awareness is this? Where is my attention? Where would my attention be if I could attend to or be aware of this? Where can I find this? Where is this been all along?
 
 comment:
 
@@ -7613,7 +7613,7 @@ And then, pick one or some qualities you want (it) to embody (e.g. elegant, econ
 
 And then explore/&#8203;experiment with doing/&#8203;holding/&#8203;being/&#8203;saying it (the movement/&#8203;posture/&#8203;speech) with that quality, or (gently, indirectly) incline towards that quality or better versions of that quality.
 
-Later, instead of a specific quality or qualities, try exploring it (the moment/&#8203;posture/&#8203;speech) (with) just (indirectly, gently) inclinig generally towards “improving”/&#8203;/&#8203;"improvement"/&#8203;“better” (on your terms, wordlessly or perhaps in your own (implicit or explicit) words.
+Later, instead of a specific quality or qualities, try exploring it (the moment/&#8203;posture/&#8203;speech) (with) just (indirectly, gently) inclining generally towards “improving”/&#8203;/&#8203;"improvement"/&#8203;“better” (on your terms, wordlessly or perhaps in your own (implicit or explicit) words.
 
 comment:
 
@@ -7655,7 +7655,7 @@ Let (the) "gravity" in/&#8203;of body (and the whole phenomenological field) sol
 
 # <span id="912auxiliary"></span><a id="allowing-salience" href="#allowing-salience">allowing salience:</a>
 
-Allow specifics of sight, sound, or body to beceme salient. (in order)
+Allow specifics of sight, sound, or body to become salient. (in order)
 
 [<a href="#912auxiliary_names">Click to go back to the corresponding entry in the "auxiliary names" appendix</a>]
 
@@ -7765,13 +7765,13 @@ Gently, patiently keep X around, at least for a while; don't try to first-pass m
 
 # <span id="923auxiliary"></span><a id="extra-body-parts" href="#extra-body-parts">extra body parts:</a>
 
-Look for extra bodyparts, like an arm or even a head. You might ask, who's arm is this? Who's head is this? and so on
+Look for extra bodyparts, like an arm or even a head. You might ask, whose arm is this? Whose head is this? and so on
 
 [<a href="#923auxiliary_names">Click to go back to the corresponding entry in the "auxiliary names" appendix</a>]
 
 # <span id="924auxiliary"></span><a id="enjoy-it" href="#YY-ZZ">enjoy it:</a>
 
-If it's safe, enjoy it---find the neutral, the pleasurable, enjoyable aspects, the not immedately bad, all of related to it, about it, and especially within it. Gently, gently, gently, maybe lightly even seek out enjoyment in it; let yourself enjoy it.
+If it's safe, enjoy it---find the neutral, the pleasurable, enjoyable aspects, the not immediately bad, all of related to it, about it, and especially within it. Gently, gently, gently, maybe lightly even seek out enjoyment in it; let yourself enjoy it.
 
 [<a href="#924auxiliary_names">Click to go back to the corresponding entry in the "auxiliary names" appendix</a>]
 
@@ -7806,7 +7806,7 @@ sometimes turns out the thing dissolves and so when/never don't make sense. but 
 
 # <span id="929auxiliary"></span><a id="enjoy-muscle-tension" href="#enjoy-muscle-tension">enjoy muscle tension:</a>
 
-If it's safe enough to do so, enjoy the muscle tension---find the neutral, the pleasurable, enjoyable aspects, the not immedately bad, all of related to it, about it, and especially within it. Gently, gently, gently, maybe lightly even seek out enjoyment in it; let yourself enjoy it.
+If it's safe enough to do so, enjoy the muscle tension---find the neutral, the pleasurable, enjoyable aspects, the not immediately bad, all of related to it, about it, and especially within it. Gently, gently, gently, maybe lightly even seek out enjoyment in it; let yourself enjoy it.
 
 comment from original scratch notes:
 
@@ -7959,7 +7959,7 @@ Consider or pretend or entertain that perhaps it *must* be the case, that it's *
 
 # <span id="943auxiliary"></span><a id="maybe-this-is-it" href="#maybe-this-is-it">maybe this is it:</a>
 
-For the seeming-or-actually-intolerable seeming-or-actually \[e.g. doom\] thing (seeming-or-actually acute or chronic or terminal health emergency or thing; life situation; money situation; career or job situation; relationship or romantic situation; social situation), explore "maybe this it," no going back, everything different "forever," it will be like this "from now on," "irrecovable," "irreversible," "this is how things are and/or will be, going forward, no going back, not like the past," "this is how it is[, maybe]"---"maybe this is it."
+For the seeming-or-actually-intolerable seeming-or-actually \[e.g. doom\] thing (seeming-or-actually acute or chronic or terminal health emergency or thing; life situation; money situation; career or job situation; relationship or romantic situation; social situation), explore "maybe this it," no going back, everything different "forever," it will be like this "from now on," "irrecoverable," "irreversible," "this is how things are and/or will be, going forward, no going back, not like the past," "this is how it is[, maybe]"---"maybe this is it."
 
 [especially credit to several people for this formulation]
 
@@ -8000,7 +8000,7 @@ Things might nonmonotonically *get* worse, and/&#8203;or of course improve, in s
 
 # <span id="947auxiliary"></span><a id="plausive-and-benign" href="#plausive-and-benign">plausible and benign:</a>
 
-Generate amd explore at least favorite one plausible and completely (or at least more) benign (alternative) explanation for some disturbing phenomenon or experience you’ve had or are having or for an inference or conclusion or prediction or expectation or assertion \[that\] you’re considering or that you’ve just drawn or are chewing on, pondering, fearing, or reacting to, or acting upon (or are possibly about to). 
+Generate and explore at least favorite one plausible and completely (or at least more) benign (alternative) explanation for some disturbing phenomenon or experience you’ve had or are having or for an inference or conclusion or prediction or expectation or assertion \[that\] you’re considering or that you’ve just drawn or are chewing on, pondering, fearing, or reacting to, or acting upon (or are possibly about to). 
 
 [<a href="#947auxiliary_names">Click to go back to the corresponding entry in the "auxiliary names" appendix</a>]
 
@@ -8044,12 +8044,12 @@ comment:
 * What would be bad if anything about not suffering as such-ish?
   
 * Ask what's good about being vigilant as such-ish?
-* Or what's necessary about being vigiilant as such-ish?
+* Or what's necessary about being vigilant as such-ish?
 * Or what's important about being vigilant as such-ish?
 * Or what is being vigilant as such-ish for, for you?
 * What would be bad if anything about not being vigilant as such-ish?
 
-Transcript shared with persmission:
+Transcript shared with permission:
 
 "I guess suffering is really important to me. It let's me know that I'm alive. It justifies my craziness to other people and makes me less embarrassed about myself. It makes me hate myself less. It creates a surface area to be loved. It's diffficult for me to know how to be loved otherwise. I'm not sure I know how to relate to people if I'm not suffering. I'm not sure I know what people expect from me if I'm not suffering. I was going to say something about hating myself or hating life or something but it's more like punishing myself, punishing other people, and punishing the world for me not getting what I want. I do want to be unique and special and suffering with respect to not getting what I want confirms that I'm unique and special—and misunderstood. I'm just so sad about the things... I'm not sure what to do with the sadness and grief. I feel like I was promised these things; I don't know by who or whom or how. I deserve to suffer. I hoped I was going to outrun suffering or something—cutting edge of everything; maybe would go different for me [no control but can make choices]. There's no point of I'm not sufferig. There's no meaning if I'm not suffering. It's not real if I'm not suffering. Way to justify my "bad behavior" to other people. s[sense of entitlement/narcissism — felt owed and angry/furious weren't delivered / outrage / so angry, mean, entitled, spoiled, do want to hurt people]"
 
@@ -8160,7 +8160,7 @@ https://xkcd.com/915/ [Last accessed: 2025-01-10]
 
 # <span id="958auxiliary"></span><a id="luxuriate" href="#luxuriate">luxuriate until:</a>
 
-Luxuriate in pain, suffering, fear, anxiety until it gets worse, burns, sears, in your limbs, everywhere, until/&#8203;as it continuously-for-a=while pleasurably burns/&#8203;hurts-so-good.
+Luxuriate in pain, suffering, fear, anxiety until it gets worse, burns, sears, in your limbs, everywhere, until/&#8203;as it continuously-for-a-while pleasurably burns/&#8203;hurts-so-good.
 
 Notes:
 

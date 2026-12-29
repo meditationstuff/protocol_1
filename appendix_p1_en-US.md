@@ -72,7 +72,7 @@ n/a
 		- protein hunger/missingness/satiety/overfull
 		- fat hunger/missingness/satiety/overfull
 		- carbohydrate hunger/missingness/satiety/overfull
-		- particular micronutrient unger/missingness/satiety/overfull
+		- particular micronutrient hunger/missingness/satiety/overfull
 	- sight
 		- hue, value, intensity, temperature, and...
 		- red, orange, yellow, green, blue, indigo, violet
@@ -212,7 +212,7 @@ n/a
 	- more
 		- untitled
 			- ought, must, should [duty, responsibility, obligation...]
-			- permittted, forbidden
+			- permitted, forbidden
 			- necessarily, must
 			- possibly, could, can, may, might
 			- [will]
@@ -484,7 +484,7 @@ n/a
 		- this meat is, this cheese is, that cheese there among all that is...
 	- particular, situational, transparent reference, [example, exemplar, ]
 		- that cup
-		- that cup there (among, in, within all of that, specifcally there, then [indicitive or subjunctive])
+		- that cup there (among, in, within all of that, specifically there, then [indicative or subjunctive])
 	- ?definite prototypical
 	- metaphorical particular
 		- pass me that thingy
@@ -498,12 +498,12 @@ n/a
 - untitled serial list
 	- vagueness imprecision lack of clarity lack of detail abstraction ambiguity equivocation unspecific general indefiniteness
 - untitled serial list
-	- X = don’t care, doesn’t matter, requirment not to matter, forced
+	- X = don’t care, doesn’t matter, requirement not to matter, forced
 - untitled serial list
 	- we = individuation (cf. boundary), identity, selfhood, my-/mine-ness, [optional?] I-ness, personhood, grouphood/collectivehood, empathy (cognitive, emotional, etc.), sympathy (including sympathetic joy), conspiracy (in the sense of breathing together but wider), compassion, love, kindness[/?care], else?
 - untitled serial list
 	- agreement, union, unanimity, consent, consensus, conspiracy
-- untitle serial list
+- untitled serial list
 	- time, space/&#8203;spatial_distance/&#8203;spatial_proximity/&#8203;spatial_nonproximity, identity, personhood, grouphood/&#8203;collectivehood/&#8203;personcollectivehood, sensation (inc. perception vs generation), herenow/therethen, knowing [implying, causing, understanding, inferring, explaining..., being...][individuation][self(-identity), self-reference, I am this one, being this one][cf selfhood or not be “I” or not vs personhood]
 	eternia [cf timeless, eternal, sempiternal, etc.]
 	subversion of identity, subversion of X
@@ -518,7 +518,7 @@ n/a
 	- extrinsic...
 	- form, mode
 	- attribute, mode
-- untitle serial list
+- untitled serial list
 	- somehow
 - 
 	- correct, right, true, properly
@@ -612,7 +612,7 @@ n/a
 	- except when
 	- difference
 	- pattern
-	- repitition
+	- repetition
 	- repeat
 	- distinction
 - untitled mixed vertical/serial list
@@ -685,7 +685,7 @@ n/a
 	- [...]
 -	argument, argumentation, persuasion, evidence, deduction, explanation, reasoning
 	- suppose OR let OR grant OR presume OR presuppose OR assume if OR when was OR were did OR didn't OR not had OR have been and OR but then would OR will OR might OR maybe OR could OR should OR shall OR notwithstanding OR nevertheless therefore OR thus OR conclude OR conclusion
-	- suppose OR let OR grant OR presume OR presuppose OR assume if OR when was OR were did OR didn't OR not had OR have been and OR but then would OR will OR might OR maybe OR could OR should OR shall OR notwithstanding OR nevertheless therefore OR thus OR conclude OR conclusion "good" OR "bad" OR "better" OR "worse" OR "mora"l OR "ethical" OR "righteous" OR "kind" OR "right" OR "wrong" OR "just" OR "unjust" OR "should" OR "shouldn't" OR immoral in the sense relative to if then
+	- suppose OR let OR grant OR presume OR presuppose OR assume if OR when was OR were did OR didn't OR not had OR have been and OR but then would OR will OR might OR maybe OR could OR should OR shall OR notwithstanding OR nevertheless therefore OR thus OR conclude OR conclusion "good" OR "bad" OR "better" OR "worse" OR "moral" OR "ethical" OR "righteous" OR "kind" OR "right" OR "wrong" OR "just" OR "unjust" OR "should" OR "shouldn't" OR immoral in the sense relative to if then
 	- Abridgement of the Debates of Congress, from 1789 to 1856, Vol. I (of 16) by Thomas Hart Benton
 	- "if" "were" "then, if" "were" "then" "would" -math -programming -logic -computer -theory
 - [untitled]
@@ -710,7 +710,7 @@ n/a
 		- seamlessness
 		- completeness
 		- nonreferentialness
-		- sponteneity
+		- spontaneity
 		- fluidity
 		- sovereignty
 		- costlessness
@@ -773,7 +773,7 @@ n/a
 	- for some reason, for whatever reason, and so on, etc.
 -
 	- to index
-	- to depic
+	- to depict
 	- to symbolize
 	- to recognize
 	- to conflate
@@ -828,7 +828,7 @@ n/a
 		- X is more abstract than Y.
 		- If Z is a positive attribute then X has less being than Y.
 		- If Z is a positive attribute then X has less reality than Y.
-		- If Z is a positive attribute than X is less perfect than Y.
+		- If Z is a positive attribute then X is less perfect than Y.
 	- definition
 		- X is Y.
 		- X is Z.

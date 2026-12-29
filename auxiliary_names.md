@@ -116,7 +116,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="104auxiliary_names" href="#plan-with-your-whole-body-not-just-your-head">plan with your whole body, not just your head</a>
 * <a id="105auxiliary_names" href="#feel-your-plans-intentions-goals-change-or-not-in-y">feel your plans/intentions/goals change (or not) in your body</a>
 * <a id="106auxiliary_names" href="#change-an-intention-plan-or-goal">change an intention, plan, or goal</a>
-* <a id="107auxiliary_names" href="#figure-or-dont">figure or dont</a>
+* <a id="107auxiliary_names" href="#figure-or-dont">figure or don't</a>
 * <a id="108auxiliary_names" href="#do-something-without-asking-permission">do something without asking permission</a>
 * <a id="109auxiliary_names" href="#be-actually-good-to-someone-without-their-consent">be actually good to someone without their consent</a>
 * <a id="110auxiliary_names" href="#solve-or-dissolve">solve or dissolve</a>
@@ -227,7 +227,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="215auxiliary_names" href="#exactly-what-it-needs">exactly what it needs</a>
 * <a id="216auxiliary_names" href="#as-a-friend">as a friend</a>
 * <a id="217auxiliary_names" href="#querying-ability">querying ability</a>
-* <a id="218auxiliary_names" href="#its-job-it-s-goal">its job, it’s goal</a>
+* <a id="218auxiliary_names" href="#its-job-it-s-goal">its job, its goal</a>
 * <a id="219auxiliary_names" href="#bad-counterfactual-actuality">bad counterfactual actuality</a>
 * <a id="220auxiliary_names" href="#state-find-the-x">state/find the X</a>
 * <a id="221auxiliary_names" href="#seek-implicit-understanding">seek implicit understanding</a>

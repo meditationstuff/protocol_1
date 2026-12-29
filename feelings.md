@@ -275,7 +275,7 @@ Frame ontology what happened, what’s happening here, why is it happening
 
 # non-committal respect and engagement:
 
-* "I hear you." cf. "ah so". non-commital etc.
+* "I hear you." cf. "ah so". non-committal etc.
 * "I have heard you."
 * "I see you."
 * "I feel you."/&#8203;"I feel it."
