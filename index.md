@@ -15540,9 +15540,9 @@ It does seem like some people are "protocol natives," as an archetype where it j
 
 TRE especially. How many subreddits have "longterm" bolted on to an acronym? Sounds like meditation.
 
-The good parts of both of these are to my mind fully and completely woven already throughout this document, and I would level ALL SORTS OF CRITIQUES at each of these. But, empirically, they do seem to be a "protocol entry point" for some people.
+The good parts of the above of these are to my mind fully and completely woven already throughout this document, and I would level ALL SORTS OF CRITIQUES at each of these. But, empirically, they do seem to be a "protocol entry point" for some people.
 
-All warnings of this document apply to both of the above, for my part.
+ALL warnings of this document apply to all of the above, for my part.
 
 So, in any case, they could be considered preliminary/&#8203;auxiliary practices, can be used with the meta protocol, can be seamlessly-&#8203;fine-&#8203;grain-&#8203;mixed-&#8203;and-&#8203;interleaved with anything in this document, and so on.
 
