@@ -21,8 +21,8 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="9auxiliary_names" href="#feel-your-feelings">feel your feelings</a>
 * <a id="10auxiliary_names" href="#relax-muscles">relax muscles</a>
 * <a id="11auxiliary_names" href="#feel-more">feel more</a>
-* <a id="12auxiliary_names" href="#feel-what-feels-good-and-bad">feel what feels good and bad</a>
-* <a id="13auxiliary_names" href="#explore-what-you-seem-to-know-understand-expect-rem">explore what you (seem to) know, understand, expect, remember</a>
+* <a id="12auxiliary_names" href="#feel-what-feels-good-and-bad-and-neutral">feel what feels good and bad</a>
+* <a id="13auxiliary_names" href="#explore-what-you-seem-to-know-understand-expect-and">explore what you (seem to) know, understand, expect, remember</a>
 * <a id="14auxiliary_names" href="#put-things-into-words-slowly-and-maybe-revise">put things into words, slowly, and maybe revise</a>
 * <a id="15auxiliary_names" href="#say-or-think-truth">say or think truth</a>
 * <a id="16auxiliary_names" href="#explore-how-you-re-thinking">explore \*how\* you’re thinking</a>
@@ -242,11 +242,11 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="230auxiliary_names" href="#notice-discomfort-h">notice discomfort [h]</a>
 * <a id="231auxiliary_names" href="#attention-pulled">attention pulled</a>
 * <a id="232auxiliary_names" href="#volitional-attention">volitional attention</a>
-* <a id="233auxiliary_names" href="#liminal-nonverbal">liminal/nonverbal</a>
+* <a id="233auxiliary_names" href="#liminal-nonverbal-inspired-by-h">liminal/nonverbal</a>
 * <a id="234auxiliary_names" href="#curiosity-for-disagreement">curiosity for disagreement</a>
 * <a id="235auxiliary_names" href="#resist-attentional-capture-1">resist attentional capture (1)</a>
 * <a id="236auxiliary_names" href="#resist-attention-capture-2">resist attention capture (2)</a>
-* <a id="237auxiliary_names" href="#balance-foreground-and-background">balance foreground and background:</a>
+* <a id="237auxiliary_names" href="#balance-foreground-and-background-cf-lippmann-and-c">balance foreground and background:</a>
 * <a id="238auxiliary_names" href="#look-past-interpretive-overlays">look past (interpretive) overlays</a>
 * <a id="239auxiliary_names" href="#the-really-truly-possibly-really-good-in-the-bad">the really truly possibly really good in the bad</a>
 * <a id="240auxiliary_names" href="#the-chakras">the chakras</a>
@@ -260,11 +260,11 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="248auxiliary_names" href="#provenance-and-historical-explanation">provenance and historical explanation</a>
 * <a id="249auxiliary_names" href="#looking-checking-with-what-you-already-have">looking/checking with what you already have</a>
 * <a id="250auxiliary_names" href="#personal-evaluative-comparison">personal evaluative comparison</a>
-* <a id="251auxiliary_names" href="#meaning">meaning</a>
+* <a id="251auxiliary_names" href="#251auxiliary">meaning</a>
 * <a id="252auxiliary_names" href="#ghost-energy-hands">ghost/energy hands</a>
 * <a id="253auxiliary_names" href="#fractured-reality">fractured reality</a>
 * <a id="254auxiliary_names" href="#look-down-through-the-body">look down through the body</a>
-* <a id="255auxiliary_names" href="#look-at-the-back-of-you-head">look at the back of you head</a>
+* <a id="255auxiliary_names" href="#look-at-the-back-of-you-head-after-headless-way">look at the back of you head</a>
 * <a id="256auxiliary_names" href="#be-pop-zen">be (pop?) zen</a>
 * <a id="257auxiliary_names" href="#stop-trying-to-escape-the-now">stop trying to escape the now</a>
 * <a id="258auxiliary_names" href="#take-a-break">take a break</a>
@@ -319,7 +319,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="307auxiliary_names" href="#just-actively-sit-bravely-and-skillfully">just [actively] sit, bravely and skillfully</a>
 * <a id="308auxiliary_names" href="#let-whatever-happens-happen">let whatever happens happen</a>
 * <a id="309auxiliary_names" href="#let-you-attention-dance">let you attention dance</a>
-* <a id="310auxiliary_names" href="#be-shameless-h">be shameless[h]</a>
+* <a id="310auxiliary_names" href="#be-shameless">be shameless[h]</a>
 * <a id="311auxiliary_names" href="#time-off-j">time off [j\*]</a>
 * <a id="312auxiliary_names" href="#respond-with-maybe-j">respond with “maybe” [j\*]</a>
 * <a id="313auxiliary_names" href="#notice-the-ways-in-which-you-are-safe">notice the ways in which you are safe</a>
@@ -471,7 +471,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="459auxiliary_names" href="#body-on-mind">body on mind</a>
 * <a id="460auxiliary_names" href="#according-to-whom">according to whom</a>
 * <a id="461auxiliary_names" href="#lightly-experimentally-intensify">lightly experimentally intensify</a>
-* <a id="462auxiliary_names" href="#something-wildly-different">something wildly different</a>
+* <a id="462auxiliary_names" href="#462auxiliary">something wildly different</a>
 * <a id="463auxiliary_names" href="#won-t">won’t</a>
 * <a id="464auxiliary_names" href="#overall">overall</a>
 * <a id="465auxiliary_names" href="#how">how</a>
@@ -576,7 +576,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="564auxiliary_names" href="#solutioning-dependency-checking">solutioning dependency checking</a>
 * <a id="565auxiliary_names" href="#contingency">contingency</a>
 * <a id="566auxiliary_names" href="#otherwiseness">otherwiseness</a>
-* <a id="567auxiliary_names" href="#need-bad-to-not-believe">need/bad to (not) believe</a>
+* <a id="567auxiliary_names" href="#need-bad-motivated-to-not-believe">need/bad to (not) believe</a>
 * <a id="568auxiliary_names" href="#postural-pull-m">postural pull [m\*]</a>
 * <a id="569auxiliary_names" href="#gestural-expansiveness-m">gestural expansiveness [m\*]</a>
 * <a id="570auxiliary_names" href="#impartial-part-helping">impartial part helping</a>
@@ -673,7 +673,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="661auxiliary_names" href="#everything-is-ok-h">everything is ok [h]</a>
 * <a id="662auxiliary_names" href="#mourn-h">mourn [h]</a>
 * <a id="663auxiliary_names" href="#forget-d">forget [d]</a>
-* <a id="664auxiliary_names" href="#super-satisfying-d">super satisfying [d]</a>
+* <a id="664auxiliary_names" href="#yawn-like-a-huge-frikken-yawn-where-you-stretch-you">super satisfying [d]</a>
 * <a id="665auxiliary_names" href="#pushing-pulling-h">pushing & pulling [h]</a>
 * <a id="666auxiliary_names" href="#what-is-this-drug-mx">what is this drug? [mx]</a>
 * <a id="667auxiliary_names" href="#watch-for-reactivity-h">watch for reactivity [h]</a>
@@ -686,11 +686,11 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="674auxiliary_names" href="#be-fluid-h">be fluid [h]</a>
 * <a id="675auxiliary_names" href="#disobey-h">disobey [h]</a>
 * <a id="676auxiliary_names" href="#go-orthogonal-h">go orthogonal [h]</a>
-* <a id="677auxiliary_names" href="#ntention-shaping-h">ntention shaping [h]</a>
+* <a id="677auxiliary_names" href="#intention-shaping-h">ntention shaping [h]</a>
 * <a id="678auxiliary_names" href="#only-action-h">only action [h]</a>
 * <a id="679auxiliary_names" href="#dream-big-h">dream big [h]</a>
 * <a id="680auxiliary_names" href="#be-generous-h">be generous [h]</a>
-* <a id="681auxiliary_names" href="#look-for-what-s-missing-h">look for what’s missing [h]</a>
+* <a id="681auxiliary_names" href="#look-for-what-s-missing">look for what’s missing [h]</a>
 * <a id="682auxiliary_names" href="#compose-a-will-h">compose a will [h]</a>
 * <a id="683auxiliary_names" href="#befriend-h">befriend [h]</a>
 * <a id="684auxiliary_names" href="#wrong-h">wrong [h]</a>
@@ -739,7 +739,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="727auxiliary_names" href="#presuppositions">presuppositions</a>
 * <a id="728auxiliary_names" href="#premises">premises</a>
 * <a id="729auxiliary_names" href="#conclusions-s">conclusions(s)</a>
-* <a id="730auxiliary_names" href="#upstream-implicatoins-inferences">upstream implicatoins/inferences</a>
+* <a id="730auxiliary_names" href="#upstream-implications-inferences">upstream implicatoins/inferences</a>
 * <a id="731auxiliary_names" href="#mechanism">mechanism</a>
 * <a id="732auxiliary_names" href="#intrinsic-motivation">intrinsic motivation</a>
 * <a id="733auxiliary_names" href="#someone-else">someone else</a>
@@ -788,7 +788,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="776auxiliary_names" href="#proximal-and-concrete-alternatives">proximal and concrete alternatives</a>
 * <a id="777auxiliary_names" href="#concrete-first-steps">concrete first steps</a>
 * <a id="778auxiliary_names" href="#goal-loops">goal loops</a>
-* <a id="779auxiliary_names" href="#real-my-version">real/my version</a>
+* <a id="779auxiliary_names" href="#real-my-version-xx">real/my version</a>
 * <a id="780auxiliary_names" href="#fantasy-forward">fantasy forward</a>
 * <a id="781auxiliary_names" href="#same-world">same world</a>
 * <a id="782auxiliary_names" href="#milliseconds-before">milliseconds before</a>
@@ -802,7 +802,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="790auxiliary_names" href="#what-you-re-already-paying-attention-to">what you're already paying attention to</a>
 * <a id="791auxiliary_names" href="#bring-to-you">bring to you</a>
 * <a id="792auxiliary_names" href="#interest-boredom-curiousity">interest, boredom, curiousity</a>
-* <a id="793auxiliary_names" href="#see-what-your-mind-is-already-doing">see what your mind is already doing</a>
+* <a id="793auxiliary_names" href="#see-what-your-mind-is-arleady-doing">see what your mind is already doing</a>
 * <a id="794auxiliary_names" href="#look-for-what-you-re-not-supposed-to-know">look for what you're not supposed to know</a>
 * <a id="795auxiliary_names" href="#riding-a-bike">riding a bike</a>
 * <a id="796auxiliary_names" href="#meditate-like-xx">meditate like [xx]</a>
@@ -894,7 +894,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="882auxiliary_names" href="#do-block-with-a-feather">do/block with a feather</a>
 * <a id="883auxiliary_names" href="#keep-company-hang-out-with-restatement">keep company, hang out with [restatement]</a>
 * <a id="884auxiliary_names" href="#align-with-it-restatement">align with it [restatement]</a>
-* <a id="885auxiliary_names" href="#best-could-have-gone">best could have gone</a>
+* <a id="885auxiliary_names" href="#best-could-have-gone-restatement">best could have gone</a>
 * <a id="886auxiliary_names" href="#cause-the-bad-thing">cause the bad thing</a>
 * <a id="887auxiliary_names" href="#make-it-worse">make it worse</a>
 * <a id="888auxiliary_names" href="#allow-yourself-to-care-about-it-admit-you-care-abou">allow yourself to care [about it]; admit you care [about it]</a>
@@ -903,7 +903,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="891auxiliary_names" href="#let-the-body-learn-from-every-pore-and-direction">let the body learn from “every pore and direction”</a>
 * <a id="892auxiliary_names" href="#self-updating">self-updating</a>
 * <a id="893auxiliary_names" href="#be-true-to-yourself">be true to yourself</a>
-* <a id="894auxiliary_names" href="#if-you-were-already-liquid-structurally-fluid">if you were already liquid, structurally fluid</a>
+* <a id="894auxiliary_names" href="#if-you-were-already-structurally-fluid">if you were already liquid, structurally fluid</a>
 * <a id="895auxiliary_names" href="#eye-phosphenes-and-blobs">eye phosphenes and blobs</a>
 * <a id="896auxiliary_names" href="#what-s-actually-going-to-happen">what's actually going to happen</a>
 * <a id="897auxiliary_names" href="#-positive-counterfactual-historical-tree">(positive) counterfactual historical tree</a>
@@ -916,7 +916,7 @@ For information on what the preliminary/auxiliary practices are and how to use t
 * <a id="904auxiliary_names" href="#fist">fist</a>
 * <a id="905auxiliary_names" href="#left-out">left out</a>
 * <a id="906auxiliary_names" href="#helping-listen">helping listen</a>
-* <a id="907auxiliary_names" href="#better-movement-stillness">better movement/&#8203;stillness</a>
+* <a id="907auxiliary_names" href="#movement-stillness">better movement/&#8203;stillness</a>
 * <a id="908auxiliary_names" href="#if-no-longer">if no longer</a>
 * <a id="909auxiliary_names" href="#surrender-to-better-ordering">surrender to better ordering</a>
 * <a id="910auxiliary_names" href="#all-the-time-in-the-world">all the time in the world</a>
