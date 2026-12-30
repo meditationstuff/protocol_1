@@ -120,14 +120,14 @@ SEE ALSO: <a href="#closely-related-external-resources">closely related external
 		* <a id="88q" href="#top-level-practices-categories">top-level practices/categories</a>
 			* <a id="90q" href="#meta-protocol">meta protocol</a>
 			* <a id="95q" href="#preliminary-auxiliary-practices">preliminary/auxiliary practices</a>
-			* <a id="96q" href="#main-practice">main practice</a>
+			* <a id="96q" href="#main-practice-s">main practice</a>
 			* <a id="112q" href="#creativity-unsticking-protocol">creativity(/unsticking) protocol</a>
-			* <a id="115q" href="#-many-protocol-interpersonal-practice">"many" protocol (interpersonal practice)</a>
+			* <a id="115q" href="#interpersonal-practice">"many" protocol (interpersonal practice)</a>
 * **How do I use this document? Also, is the above sort of "everything"? No! This just scratches the surface!**
 	* (After you read about risks, warnings, cautions, etc., do jump around in the document as per your interest.)
 	* *See these sections:*
 		* <a id="19q" href="#introduction-getting-over-the-hump-text-interpretat">introduction; getting over the hump; text interpretation</a>
-		* <a id="19aqh" href="#preconceiving-direct-reifying-draft-suggested-above">preconceiving, direct reifying [draft; suggested above as well]</a>
+		* <a id="19aqh" href="#preconceiving-direct-reifying-draft">preconceiving, direct reifying [draft; suggested above as well]</a>
 		* <a href="#11">Full Table of Contents</a>
 
 (NOTE: FOR TAKES ON THIS MATERIAL BY OTHER PEOPLE,  
@@ -401,7 +401,7 @@ Sometimes I revise the anchor links to different sections in the document. When 
 	* <a id="158cah" href="#love-placeholder">love placeholder</a>
 	* <a id="158dah" href="#wellbeing-placeholder">wellbeing placeholder</a>
 	* <a id="158da1c1h" href="#autonomic-harmony-placeholder">autonomic harmony placeholder</a>
-	* <a id="158dbh" href="#-ball-of-string-analogy-and-more-on-posture-and-fee"> ball of string analogy and more on posture and feedback loops (draft)</a>
+	* <a id="158dbh" href="#ball-of-string-analogy-and-more-on-posture-and-feed"> ball of string analogy and more on posture and feedback loops (draft)</a>
 	* <a id="158da1h" href="#far-reaches-of-meditation">far reaches of meditation (no particular order [yet])</a>
 		* <a id="158da1a1ah" href="#on-groundlessness-a-brief-note">on groundlessness, a brief note</a>
 		* <a id="158da1a1bh" href="#dreamlikeness">dreamlikeness</a>
@@ -15517,7 +15517,7 @@ See also:
 
 * Search for "epistemic closure", "transitive closure" (without the quotes) elsewhere in this document.
 * <a href="#180h">embodied learning (sequence of sections)</a>
-* <a href="185h">epistemics (sequence sections)</a>
+* <a href="#185h">epistemics (sequence sections)</a>
 
 [<a href="#192i1h">Go up to this section's line in the Full Table of Contents</a>][<a href="#qq">Go to the Partial Guided Tour (in the Quick Start Guide)</a>]
 

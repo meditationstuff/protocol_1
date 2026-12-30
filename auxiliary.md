@@ -7771,7 +7771,7 @@ Look for extra bodyparts, like an arm or even a head. You might ask, who's arm i
 
 [<a href="#923auxiliary_names">Click to go back to the corresponding entry in the "auxiliary names" appendix</a>]
 
-# <span id="924auxiliary"></span><a id="enjoy-it" href="#YY-ZZ">enjoy it:</a>
+# <span id="924auxiliary"></span><a id="enjoy-it" href="#enjoy-it">enjoy it:</a>
 
 If it's safe, enjoy it---find the neutral, the pleasurable, enjoyable aspects, the not immedately bad, all of related to it, about it, and especially within it. Gently, gently, gently, maybe lightly even seek out enjoyment in it; let yourself enjoy it.
 
